@@ -1,8 +1,10 @@
 ## Edit Toolbar Menu
 A list of options will appear in the top center of the window, and some may not be needed. To edit this toolbar, do the following:
 1. Go to **Editor > Manage Editor Features**
-2. Check or uncheck options under **Enabled Features**
-3. Create a profile if desired
+2. Create a **New** profile
+3. Click **Make Current**
+4. Check or uncheck options under **Enabled Features**
+5. Click **Ok**
 
 ## Set Project Up For Pixel Art
 1. Go to **Project > Project Settings**
