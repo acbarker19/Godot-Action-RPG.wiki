@@ -19,7 +19,7 @@ Welcome to the Godot-Simple-RPG wiki!
   * [Player Movement](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-movement)
 * [Additional Article About Jitter and Stutter](https://docs.godotengine.org/uk/latest/tutorials/misc/jitter_stutter.html)
 
-## Episode 3
+## [Episode 3: Collisions + Move_And_Slide](https://www.youtube.com/watch?v=TQKXU7iSWUU&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=3)
 * General Godot Information
   * [Toggle Pixel Snapping in the Main Window](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#toggle-pixel-snapping-in-the-main-window)
   * [Move a Child Node Without Moving the Parent Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#move-a-child-node-without-moving-the-parent-node)
