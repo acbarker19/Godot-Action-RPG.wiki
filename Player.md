@@ -35,5 +35,4 @@ func _physics_process(delta):
 1. Click on the Player node
 2. Add a new **CollisionShape2D**
 3. Select **Shape** > **New CapsuleShape2D**
-4. Change size of capsule using handles around capsule outline
-  * If desired, turn on **Use Pixel Snap**
+4. Change size of capsule using handles around capsule outline. If desired, [turn on pixel snapping](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#toggle-pixel-snapping-in-the-main-window)
