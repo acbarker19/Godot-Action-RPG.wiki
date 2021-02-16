@@ -12,3 +12,17 @@ A list of options will appear in the top center of the window, and some may not 
 3. Set **Size > Width** and **Height** of window (This game uses 320 x 180). This sets how many pixels are visible in the window.
 4. Set **Size > Test Width** and **Test Height** of window (This game uses 1280 x 720). This sets the size of the window.
 5. Set **Stretch > Mode** to **2d**
+
+## Handling Screens with Different Aspect Ratios
+There will likely be players with screens that do not match the game's aspect ratio. To handle this, do the following:
+1. Go to **Project** > **Project Settings** in the window menu
+2. In the left menu, go to **Display** > **Window**
+3. In the main area, go to **Stretch** > **Aspect**
+4. Choose one of the options
+
+The options for aspect ratios can be [read about here](https://docs.godotengine.org/en/stable/tutorials/viewports/multiple_resolutions.html#stretch-aspect) with image examples, or read below:
+* Ignore: Pixels will stretch so the entire window is filled
+* Keep: The aspect ratio is preserved, the game is centered in the window, and black bars are added to the top and bottom or the left and right depending on if the window is taller or wider than the aspect ratio
+* Keep Width: The aspect ratio is preserved, the game is centered horizontally in the window, and black bars are added to the sides if the height is too short, but the content is expanded downwards if the window is too tall
+* Keep Height: The aspect ratio is preserved, the game is centered vertically in the window, and black bars are added to the top and bottom if the width is too short, but the content is expanded to the right if the window is too wide
+* Expand: The aspect ration is preserved, but the content is expanded downwards or to the right if the window is too tall or too wide
