@@ -11,3 +11,7 @@
 
 ## Do Something on Key Press
 `if Input.is_action_pressed("ui_KEYNAMEHERE"):`
+
+## Lock a Node's Child Nodes
+1. Select the parent node
+2. In the top menu, select **Make sure the object's children are not selectable** (Looks like 2 boxes stacked diagonally)
