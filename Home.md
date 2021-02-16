@@ -1,6 +1,6 @@
 Welcome to the Godot-Simple-RPG wiki!
 
-Episode 1
+## Episode 1
 * General Godot Information
   * [Different Types of Bodies for Objects](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#different-types-of-bodies-for-objects)
   * [Attaching a Script to a Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#attaching-a-script-to-a-node)
