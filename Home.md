@@ -17,3 +17,4 @@ Welcome to the Godot-Simple-RPG wiki!
 ## [Episode 2: Delta + Smooth Movement](https://www.youtube.com/watch?v=EQA9MJ5_TxU&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=2)
 * Player
   * [Player Movement](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-movement)
+* [Additional Article About Jitter and Stutter](https://docs.godotengine.org/uk/latest/tutorials/misc/jitter_stutter.html)
