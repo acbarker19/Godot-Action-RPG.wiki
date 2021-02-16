@@ -21,6 +21,10 @@ When you are able to change the size or position of an object in the main window
 1. Click on the 3 dots in the top menu
 2. Check or uncheck **Use Pixel Snap**
 
+## Toggle Grid Snapping in the Main Window
+When you are able to change the size or position of an object in the main window, it might be useful to have your changes always snap to the nearest grid tile. To toggle this, do the following:
+1. Click on the **Use Grid Snap** button in the top menu (Looks like a tic-tac-toe board with a magnet)
+
 ## Move a Child Node Without Moving the Parent Node
 1. Select the child node
 2. Hold the **alt** key and drag the child node in the main window
