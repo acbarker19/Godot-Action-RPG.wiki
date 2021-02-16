@@ -23,5 +23,7 @@ Welcome to the Godot-Simple-RPG wiki!
 * General Godot Information
   * [Toggle Pixel Snapping in the Main Window](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#toggle-pixel-snapping-in-the-main-window)
   * [Move a Child Node Without Moving the Parent Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#move-a-child-node-without-moving-the-parent-node)
+* Environment
+  * [How to Create a Collidable Environment](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-create-a-collidable-environment)
 * Player
   * [Player Collisions](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-collisions)
