@@ -36,3 +36,5 @@ func _physics_process(delta):
 2. Add a new **CollisionShape2D**
 3. Select **Shape** > **New CapsuleShape2D**
 4. Change size of capsule using handles around capsule outline. If desired, [turn on pixel snapping](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#toggle-pixel-snapping-in-the-main-window)
+5. [Move the capsule using the **alt** key](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#move-a-child-node-without-moving-the-parent-node)
+6. Rotate the capsule if desired
