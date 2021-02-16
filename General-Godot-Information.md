@@ -15,3 +15,8 @@
 ## Lock a Node's Child Nodes
 1. Select the parent node
 2. In the top menu, select **Make sure the object's children are not selectable** (Looks like 2 boxes stacked diagonally)
+
+## Toggle Pixel Snapping in the Main Window
+When you are able to change the size or position of an object in the main window, it might be useful to have your changes always snap to the nearest pixel. To toggle this, do the following:
+1. Click on the 3 dots in the top menu
+2. Check or uncheck **Use Pixel Snap**
