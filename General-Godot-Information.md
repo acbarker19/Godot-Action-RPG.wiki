@@ -20,3 +20,7 @@
 When you are able to change the size or position of an object in the main window, it might be useful to have your changes always snap to the nearest pixel. To toggle this, do the following:
 1. Click on the 3 dots in the top menu
 2. Check or uncheck **Use Pixel Snap**
+
+## Move a Child Node Without Moving the Parent Node
+1. Select the child node
+2. Hold the **alt** key and drag the child node in the main window
