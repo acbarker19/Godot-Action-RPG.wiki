@@ -30,6 +30,7 @@ func _physics_process(delta):
 	velocity = move_and_slide(velocity)`
 * `delta` is the time it took the last frame to process
 * `input_vector = input_vector.normalized()` will normalize the velocity so that the player character will always travel at the same speed regardless of how many keys are held at the same time
+* At the end of the function, you can use `velocity = move_and_collide(velocity * delta)` if you want the player to stop when they run into a collidable object, or you can use `velocity = move_and_slide(velocity)` if you want the player to be able to slide around a collidable object
 
 ## Player Collisions
 1. Click on the Player node
