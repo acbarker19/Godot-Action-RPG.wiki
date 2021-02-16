@@ -14,3 +14,6 @@ Welcome to the Godot-Simple-RPG wiki!
 * Sprites and Animations
   * [Remove Blurry Edges from Sprites](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#remove-blurry-edges-from-sprites)
   * [How to Create an Animation Using a Spritesheet](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-create-an-animation-using-a-spritesheet)
+## Episode 2
+* Player
+  * [Player Movement](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-movement)
