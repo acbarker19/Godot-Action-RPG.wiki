@@ -6,7 +6,7 @@
 5. [Create the sprite animation](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-create-an-animation-using-a-spritesheet)
 6. Click on the **Player** node
 7. [Attach a script](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#attaching-a-script-to-a-node)
-8. Make sure the path leads to the **Player** folder
+8. Make sure the script path leads to the **Player** folder
 
 ## Player Movement
 Inside the Player.gd script, add the following:
@@ -30,3 +30,10 @@ func _physics_process(delta):
 	velocity = move_and_slide(velocity)`
 * `delta` is the time it took the last frame to process
 * `input_vector = input_vector.normalized()` will normalize the velocity so that the player character will always travel at the same speed regardless of how many keys are held at the same time
+
+## Player Collisions
+1. Click on the Player node
+2. Add a new **CollisionShape2D**
+3. Select **Shape** > **New CapsuleShape2D**
+4. Change size of capsule using handles around capsule outline
+  * If desired, turn on **Use Pixel Snap**
