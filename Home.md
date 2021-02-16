@@ -20,10 +20,12 @@ Welcome to the Godot-Simple-RPG wiki!
 * [Additional Article About Jitter and Stutter](https://docs.godotengine.org/uk/latest/tutorials/misc/jitter_stutter.html)
 
 ## [Episode 3: Collisions + Move_And_Slide](https://www.youtube.com/watch?v=TQKXU7iSWUU&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=3)
+* Environment
+  * [How to Create a Collidable Environment](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-create-a-collidable-environment)
 * General Godot Information
   * [Toggle Pixel Snapping in the Main Window](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#toggle-pixel-snapping-in-the-main-window)
   * [Move a Child Node Without Moving the Parent Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#move-a-child-node-without-moving-the-parent-node)
-* Environment
-  * [How to Create a Collidable Environment](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-create-a-collidable-environment)
 * Player
   * [Player Collisions](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-collisions)
+* Project Setup
+  * [Handling Screens with Different Aspect Ratios](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#handling-screens-with-different-aspect-ratios)
