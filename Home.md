@@ -1,6 +1,6 @@
 Welcome to the Godot-Simple-RPG wiki!
 
-## Episode 1
+## [Episode 1](https://www.youtube.com/watch?v=mAbG8Oi-SvQ&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=1)
 * General Godot Information
   * [Different Types of Bodies for Objects](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#different-types-of-bodies-for-objects)
   * [Attaching a Script to a Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#attaching-a-script-to-a-node)
@@ -14,6 +14,6 @@ Welcome to the Godot-Simple-RPG wiki!
 * Sprites and Animations
   * [Remove Blurry Edges from Sprites](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#remove-blurry-edges-from-sprites)
   * [How to Create an Animation Using a Spritesheet](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-create-an-animation-using-a-spritesheet)
-## Episode 2
+## [Episode 2: Delta + Smooth Movement](https://www.youtube.com/watch?v=EQA9MJ5_TxU&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=2)
 * Player
   * [Player Movement](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-movement)
