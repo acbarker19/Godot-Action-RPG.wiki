@@ -1,1 +1,16 @@
 Welcome to the Godot-Simple-RPG wiki!
+
+Episode 1
+* General Godot Information
+  * [Different Types of Bodies for Objects](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#different-types-of-bodies-for-objects)
+  * [Attaching a Script to a Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#attaching-a-script-to-a-node)
+  * [Do Something on Key Press](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#do-something-on-key-press)
+  * [Lock a Node's Child Nodes](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#lock-a-nodes-child-nodes)
+* Player
+  * [How to Create the Player](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#how-to-create-the-player)
+* Project Setup
+  * [Edit Toolbar Menu](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#edit-toolbar-menu)
+  * [Set Project Up For Pixel Art](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#edit-toolbar-menu)
+* Sprites and Animations
+  * [Remove Blurry Edges from Sprites](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#remove-blurry-edges-from-sprites)
+  * [How to Create an Animation Using a Spritesheet](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-create-an-animation-using-a-spritesheet)
