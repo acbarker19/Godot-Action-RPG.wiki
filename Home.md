@@ -1,6 +1,8 @@
 Welcome to the Godot-Simple-RPG wiki!
 
 ## [Episode 1](https://www.youtube.com/watch?v=mAbG8Oi-SvQ&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=1)
+* Environment
+  * [How to Create a Level](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-create-a-level)
 * General Godot Information
   * [Different Types of Bodies for Objects](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#different-types-of-bodies-for-objects)
   * [Attaching a Script to a Node](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#attaching-a-script-to-a-node)
@@ -31,8 +33,8 @@ Welcome to the Godot-Simple-RPG wiki!
   * [Handling Screens with Different Aspect Ratios](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#handling-screens-with-different-aspect-ratios)
 
 ## [Episode 4: Scenes + YSort Node](https://www.youtube.com/watch?v=UfKMgHbaGow&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=4)
+* Environment
+  * [How to Manage When Objects are Behind Other Objects (YSort)](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-manage-when-objects-are-behind-other-objects-ysort)
 * General Godot Information
   * [Create Object That Can Be Re-used Across Scenes](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#create-object-that-can-be-re-used-across-scenes)
   * [Add Re-usable Object to Scene](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#add-re-usable-object-to-scene)
-* Environment
-  * [How to Manage When Objects are Behind Other Objects (YSort)](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-manage-when-objects-are-behind-other-objects-ysort)
