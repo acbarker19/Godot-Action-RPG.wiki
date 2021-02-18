@@ -28,3 +28,14 @@ When you are able to change the size or position of an object in the main window
 ## Move a Child Node Without Moving the Parent Node
 1. Select the child node
 2. Hold the **alt** key and drag the child node in the main window
+
+## Create Object That Can Be Re-used Across Scenes
+1. Right-click node that you wish to re-use
+2. Select **Save Branch as Scene**
+3. Select save location
+4. Click the object's **Open in Editor** button (Looks like movie clapperboard)
+5. Make sure position is set to (0,0)
+
+## Add Re-usable Object to Scene
+1. In the FileSystem in the bottom left, open the folder with the object
+2. Drag the **OBJECT.tscn** file into the main window
