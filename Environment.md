@@ -1,3 +1,8 @@
+## How to Create a Level
+1. Click the **+** button at the top of the main window
+2. Select **2D Scene** in the left menu
+3. Save the scene to the desired folder
+
 ## How to Create a Collidable Environment
 1. Click on the World node
 2. Add a new **StaticBody2D**
