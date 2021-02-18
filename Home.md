@@ -29,3 +29,8 @@ Welcome to the Godot-Simple-RPG wiki!
   * [Player Collisions](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-collisions)
 * Project Setup
   * [Handling Screens with Different Aspect Ratios](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#handling-screens-with-different-aspect-ratios)
+
+## [Episode 4: Scenes + YSort Node](https://www.youtube.com/watch?v=UfKMgHbaGow&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=4)
+* General Godot Information
+  * [Create Object That Can Be Re-used Across Scenes](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#create-object-that-can-be-re-used-across-scenes)
+  * [Add Re-usable Object to Scene](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#add-re-usable-object-to-scene)
