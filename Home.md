@@ -34,3 +34,5 @@ Welcome to the Godot-Simple-RPG wiki!
 * General Godot Information
   * [Create Object That Can Be Re-used Across Scenes](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#create-object-that-can-be-re-used-across-scenes)
   * [Add Re-usable Object to Scene](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#add-re-usable-object-to-scene)
+* Environment
+  * [How to Manage When Objects are Behind Other Objects (YSort)](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Environment#how-to-manage-when-objects-are-behind-other-objects-ysort)
