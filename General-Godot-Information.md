@@ -30,11 +30,15 @@ When you are able to change the size or position of an object in the main window
 2. Hold the **alt** key and drag the child node in the main window
 
 ## Create Object That Can Be Re-used Across Scenes
-1. Right-click node that you wish to re-use
-2. Select **Save Branch as Scene**
-3. Select save location
-4. Click the object's **Open in Editor** button (Looks like movie clapperboard)
-5. Make sure position is set to (0,0)
+If there is a node that you have already created, skip to step 4.
+1. Press the **+** button at the top of the main window
+2. Select **2D Scene**, **User Interface**, or **Other Node**. If the object is being placed in a scene, it will most likely be **Other Node**
+3. Set up the object however you wish
+4. Right-click node that you wish to re-use
+5. Select **Save Branch as Scene**
+6. Select save location
+7. Click the object's **Open in Editor** button (Looks like movie clapperboard)
+8. Make sure position is set to (0,0)
 
 ## Add Re-usable Object to Scene
 1. In the FileSystem in the bottom left, open the folder with the object
