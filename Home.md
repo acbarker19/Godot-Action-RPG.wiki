@@ -15,7 +15,7 @@ Welcome to the Godot-Simple-RPG wiki!
   * [Set Project Up For Pixel Art](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#edit-toolbar-menu)
 * Sprites and Animations
   * [Remove Blurry Edges from Sprites](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#remove-blurry-edges-from-sprites)
-  * [How to Create an Animation Using a Spritesheet](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-create-an-animation-using-a-spritesheet)
+  * [How to Attach a Spritesheet to an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-attach-a-spritesheet-to-an-object)
 ## [Episode 2: Delta + Smooth Movement](https://www.youtube.com/watch?v=EQA9MJ5_TxU&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=2)
 * Player
   * [Player Movement](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#player-movement)
