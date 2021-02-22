@@ -34,3 +34,12 @@ Some images will have blurry edges when imported. To avoid this:
 2. Click the **AnimationPlayer** node
 3. In the bottom menu, click the dropdown and select the animation that will be the starting animation
 4. In the bottom menu, click the **Autoplay on Load** button (Looks like an arrow pointing right with an **A** in it)
+
+## Play an Animation
+In an object's script, you must add the following variable:
+
+`onready var animationPlayer $AnimationPlayer`
+
+Note that **$AnimationPlayer** may be named differently if you have renamed the **AnimationPlayer** node. To call an animation, you must use:
+
+`animationPlayer.play("AnimationName")`
