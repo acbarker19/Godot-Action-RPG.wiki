@@ -40,6 +40,9 @@ Welcome to the Godot-Simple-RPG wiki!
   * [Add Re-usable Object to Scene](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#add-re-usable-object-to-scene)
 
 ## [Episode 5: AnimationPlayer](https://www.youtube.com/watch?v=wX145eoLFSM&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=5)
+* General Godot Information
+  * [Assign Variable When Object is Ready](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#assign-variable-when-object-is-ready)
 * Sprites and Animations
   * [How to Add an Animation to an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-add-an-animation-to-an-object)
   * [Select the Starting Animation of an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#select-the-starting-animation-of-an-object)
+  * [Play an Animation](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#play-an-animation)
