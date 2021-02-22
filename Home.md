@@ -38,3 +38,8 @@ Welcome to the Godot-Simple-RPG wiki!
 * General Godot Information
   * [Create Object That Can Be Re-used Across Scenes](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#create-object-that-can-be-re-used-across-scenes)
   * [Add Re-usable Object to Scene](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#add-re-usable-object-to-scene)
+
+## [Episode 5: AnimationPlayer](https://www.youtube.com/watch?v=wX145eoLFSM&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=5)
+* Sprites and Animations
+  * [How to Add an Animation to an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-add-an-animation-to-an-object)
+  * [Select the Starting Animation of an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#select-the-starting-animation-of-an-object)
