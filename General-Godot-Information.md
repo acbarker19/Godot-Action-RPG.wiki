@@ -43,3 +43,17 @@ If there is a node that you have already created, skip to step 4.
 ## Add Re-usable Object to Scene
 1. In the FileSystem in the bottom left, open the folder with the object
 2. Drag the **OBJECT.tscn** file into the main window
+
+## Assign Variable When Object is Ready
+Some variables will use an object's nodes and require the object's **_ready()** function to be called. This can be seen below:
+```
+var variableName = null
+
+func _ready():
+	variableName = $NodeName
+```
+This can be shortened to the following:
+
+`onready var variableName = $NodeName`
+
+**onready** will wait for the object to completely load. **$** will allow you to access an object's child node.
