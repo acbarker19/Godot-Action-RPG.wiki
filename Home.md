@@ -1,4 +1,4 @@
-Welcome to the Godot-Simple-RPG wiki!
+The following is a breakdown of what is learned in each episode. This includes the broad topics, as well as some helpful bits of information.
 
 ## [Episode 1](https://www.youtube.com/watch?v=mAbG8Oi-SvQ&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=1)
 * Environment
