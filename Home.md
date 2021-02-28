@@ -46,3 +46,8 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [How to Add an Animation to an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-add-an-animation-to-an-object)
   * [Select the Starting Animation of an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#select-the-starting-animation-of-an-object)
   * [Play an Animation](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#play-an-animation)
+
+## [Episode 6: Animation in All Directions with an AnimationTree](https://www.youtube.com/watch?v=Z9aR9IiiHT8&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=6)
+* Sprites and Animations
+  * [Add an Animation Tree for Controlling When Different Animations Play](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#add-an-animation-tree-for-controlling-when-different-animations-play)
+  * [Adding Basic Animations and Transitions to AnimationTrees](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-basic-animations-and-transitions-to-animationtrees)
