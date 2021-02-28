@@ -42,3 +42,18 @@ func _physics_process(delta):
 4. Change size of capsule using handles around capsule outline. If desired, [turn on pixel snapping](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#toggle-pixel-snapping-in-the-main-window)
 5. [Move the capsule using the **alt** key](https://github.com/acbarker19/Godot-Simple-RPG/wiki/General-Godot-Information#move-a-child-node-without-moving-the-parent-node)
 6. Rotate the capsule if desired
+
+## Player Movement Animations
+Once you have [created an AnimationTree](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-complex-animations-that-handle-directions-to-animationtrees) containing the idle and run animations and [added transitions between them](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-transitions-between-animations), go inside the Player.gd script and add the following (only the relevant code is shown):
+```
+onready var animationTree = $AnimationTree
+onready var animationState = animationTree.get("parameters/playback")
+
+func _physics_process(delta):
+	if input_vector != Vector2.ZERO:
+		animationTree.set("parameters/Idle/blend_position", input_vector)
+		animationTree.set("parameters/Run/blend_position", input_vector)
+		animationState.travel("Run")
+	else:
+		animationState.travel("Idle")
+```
