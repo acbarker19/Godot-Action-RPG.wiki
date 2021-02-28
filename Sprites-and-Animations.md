@@ -52,11 +52,31 @@ Note that **$AnimationPlayer** may be named differently if you have renamed the 
 5. Select **Tree Root** > **New AnimationNodeStateMachine**
 6. Check the **Active** checkbox in the right menu
 
-## Adding Basic Animations and Transitions to AnimationTrees
+## Adding Basic Animations to AnimationTrees
 1. Open the object's scene
 2. Select an **AnimationTree** node
-3. In the bottom menu, right click, select **Add Animation**, and choose an animation to add
-4. Repeat step 7 to add another animation
+
+## Adding Complex Animations that Handle Directions to AnimationTrees
+1. Open the object's scene
+2. Select an **AnimationTree** node
+3. In the bottom menu, right click, and select **Add BlendSpace2D**
+4. Rename the **BlendSpace2D** to match the type of animation that it will control. For example, a **BlendSpace2D** named **Idle** would control the IdleRight, IdleLeft, etc. animations.
+5. Click the edit icon on the **BlendSpace2D** (Looks like a pencil)
+6. Select the **Create points** button (Looks like a pencil with a dot next to it)
+7. Click on the graph, select **Add Animation**, and choose the desired animation based on the following areas of the graph:
+  * Left is when the object faces left
+  * Up is when the object faces down (the Y value is larger, and the Y values in the gameplay window increase going down)
+  * Right is when the object faces right
+  * Down is when the object faces up (the Y value is smaller, and the Y values in the gameplay window decrease going up)
+8. Select the **Blend** dropdown and choose the option that is a dotted line (the smooth line is for 3D animations that should transition between one another)
+9. To test, go back to the **Root** tab in the bottom menu, play the animation, edit the animation again, click the **Set the blending position within the space** button (Look like a crosshair with a cursor), and drag the crosshair inside the graph
+10. Once you are done testing, go to the menu on the right, select **Parameters**, and set the **Blend Position** to (0,0)
+
+## Adding Transitions Between Animations
+1. Open the object's scene
+2. Select an **AnimationTree** node
+3. In the bottom menu add your simple or complex animations described above
+4. Repeat step 3 to add another animation
 5. Click the **Connect nodes** button (Looks like a line with a triangle going through it)
 6. Drag a transition between the two animations. If desired, create transitions going both directions.
 7. Edit the option in the menu on the right. **Switch Mode** will set when an animation should play. **Auto Advance** will make a transition always occur automatically between the animations, such as the Idle animation always occurring after the Run animation.
