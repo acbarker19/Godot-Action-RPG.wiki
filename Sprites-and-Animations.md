@@ -80,3 +80,24 @@ Note that **$AnimationPlayer** may be named differently if you have renamed the 
 5. Click the **Connect nodes** button (Looks like a line with a triangle going through it)
 6. Drag a transition between the two animations. If desired, create transitions going both directions.
 7. Edit the option in the menu on the right. **Switch Mode** will set when an animation should play. **Auto Advance** will make a transition always occur automatically between the animations, such as the Idle animation always occurring after the Run animation.
+
+## Select a Default Animation in an AnimationTree
+1. Open the object's scene
+2. Select an **AnimationTree** node
+3. Select the desired animation in the graph
+4. Click **Toggle autoplay this animation on start, restart or seek to zero** (Looks like an arrow with an "A" inside it)
+5. Make sure there are no conflicting default animations in the **AnimationPlayer**
+
+## Play an AnimationTree
+In an object's script, you must add the following variables:
+
+`onready var animationTree $AnimationTree`
+`onready var animationState = animationTree.get("parameters/playback")`
+
+Note that **$AnimationTree** may be named differently if you have renamed the **AnimationTree** node. If you are using a complex animation that controls the direction of the animation, you must call this to change the direction:
+
+`animationTree.set("parameters/ANIMATION_NAME_IN_ANIMATIONTREE/blend_position", VECTOR2_THAT_SPECIFIES_WHICH_WAY_ANIMATION_SHOULD_FACE)`
+
+To change between animations in the **AnimationTree**, you must add the following:
+
+`animationState.travel("ANIMATION_NAME_IN_ANIMATIONTREE")`
