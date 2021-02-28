@@ -43,3 +43,20 @@ In an object's script, you must add the following variable:
 Note that **$AnimationPlayer** may be named differently if you have renamed the **AnimationPlayer** node. To call an animation, you must use:
 
 `animationPlayer.play("AnimationName")`
+
+## Add an Animation Tree for Controlling When Different Animations Play
+1. Open the object's scene
+2. Add an **AnimationTree** node
+3. In the menu on the right, select **Anim Player** > **Assign**
+4. In the popup window, select the object's **AnimationPlayer**. To create one, [follow these steps](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-add-an-animation-to-an-object).
+5. Select **Tree Root** > **New AnimationNodeStateMachine**
+6. Check the **Active** checkbox in the right menu
+
+## Adding Basic Animations and Transitions to AnimationTrees
+1. Open the object's scene
+2. Select an **AnimationTree** node
+3. In the bottom menu, right click, select **Add Animation**, and choose an animation to add
+4. Repeat step 7 to add another animation
+5. Click the **Connect nodes** button (Looks like a line with a triangle going through it)
+6. Drag a transition between the two animations. If desired, create transitions going both directions.
+7. Edit the option in the menu on the right. **Switch Mode** will set when an animation should play. **Auto Advance** will make a transition always occur automatically between the animations, such as the Idle animation always occurring after the Run animation.
