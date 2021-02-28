@@ -53,3 +53,4 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Adding Basic Animations to AnimationTrees](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-basic-animations-to-animationtrees)
   * [Adding Complex Animations that Handle Directions to AnimationTrees](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-complex-animations-that-handle-directions-to-animationtrees)
   * [Adding Transitions Between Animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-transitions-between-animations)
+  * [Play an AnimationTree](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#play-an-animationtree)
