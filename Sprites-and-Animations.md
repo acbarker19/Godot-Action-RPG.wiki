@@ -63,7 +63,7 @@ Note that **$AnimationPlayer** may be named differently if you have renamed the 
 4. Rename the **BlendSpace2D** to match the type of animation that it will control. For example, a **BlendSpace2D** named **Idle** would control the IdleRight, IdleLeft, etc. animations.
 5. Click the edit icon on the **BlendSpace2D** (Looks like a pencil)
 6. Select the **Create points** button (Looks like a pencil with a dot next to it)
-7. Click on the graph, select **Add Animation**, and choose the desired animation based on the following areas of the graph:
+7. Click on the graph, select **Add Animation**, and choose the desired animation. If your animation has 4 directions, you would likely have the points at the furthest point along each axis, although you may want to make some changes for [diagonal movement](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-fix-diagonal-movement-in-an-animationtree). To understand the directions, refer to the following:
   * Left is when the object faces left
   * Up is when the object faces down (the Y value is larger, and the Y values in the gameplay window increase going down)
   * Right is when the object faces right
