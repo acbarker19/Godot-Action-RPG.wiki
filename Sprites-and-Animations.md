@@ -101,3 +101,11 @@ Note that **$AnimationTree** may be named differently if you have renamed the **
 To change between animations in the **AnimationTree**, you must add the following:
 
 `animationState.travel("ANIMATION_NAME_IN_ANIMATIONTREE")`
+
+## How to Fix Diagonal Movement in an AnimationTree
+When the object moves diagonally, the animation direction may be inconsistent, such as some diagonal directions using the sideways animations while other diagonal directions use the up and down animations. To fix this, do the following:
+1. Open the object's scene
+2. Select an **AnimationTree** node
+3. Select the desired animation in the graph
+4. For any direction that you do not want to show at diagonals, make the axis 1.1 and drag the point all the way to the edge. For example, if you always want left and right animations when moving diagonally, then you would make both Y axes equal 1.1 and drag the top and bottom points all the way to the edge.
+This method works because the animation will prioritize lower values, so by setting the least desired animations to higher values, they will not be triggered unless you are much closer to their value.
