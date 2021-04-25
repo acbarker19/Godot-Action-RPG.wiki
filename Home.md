@@ -12,7 +12,7 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [How to Create the Player](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Player#how-to-create-the-player)
 * Project Setup
   * [Edit Toolbar Menu](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#edit-toolbar-menu)
-  * [Set Project Up For Pixel Art](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#edit-toolbar-menu)
+  * [Set Project Up For Pixel Art](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Project-Setup#set-project-up-for-pixel-art)
 * Sprites and Animations
   * [Remove Blurry Edges from Sprites](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#remove-blurry-edges-from-sprites)
   * [How to Attach a Spritesheet to an Object](https://github.com/acbarker19/Godot-Simple-RPG/wiki/Sprites-and-Animations#how-to-attach-a-spritesheet-to-an-object)
