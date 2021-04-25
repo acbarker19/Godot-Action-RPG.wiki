@@ -62,3 +62,5 @@ The following is a breakdown of what is learned in each episode. This includes t
 * Environment
   * [How to Create a Repeating Background Using Sprite Nodes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-create-a-repeating-background-using-sprite-nodes)
   * [How to Create a Repeating Background Using TextureRect Nodes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-create-a-repeating-background-using-texturerect-nodes)
+  * [How to Set Up a TileSet](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-set-up-a-tileset)
+  * [How to Set the Icon of a TileSet](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-set-the-icon-of-a-tileset)
