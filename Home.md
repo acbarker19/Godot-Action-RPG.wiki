@@ -57,3 +57,5 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Adding Transitions Between Animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-transitions-between-animations)
   * [Play an AnimationTree](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#play-an-animationtree)
   * [How to Fix Diagonal Movement in an AnimationTree](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-fix-diagonal-movement-in-an-animationtree)
+
+## [Episode 7: Background Grass and Dirt Path Autotile](https://www.youtube.com/watch?v=v75IMavnRUs&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=7)
