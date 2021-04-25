@@ -43,3 +43,35 @@ This is a quicker method but possibly has drawbacks due to it being a control no
 3. Select **TextureRect**
 4. Drag the texture file from the bottom left menu to **Texture** in the right menu
 5. In the right menu, select **Stretch Mode** > **Tile**
+6. Expand the texture to the desired size using the handles in the editor window
+
+## How to Add a TileMap
+TileMaps are used to quickly draw areas of the background that can be programmatically connected together to make the best-looking image.
+1. Click the World node
+2. Select **Add Child Node**
+3. Select **TileMap**
+4. In the right menu, set the correct **Cell** > **Size** (This game uses 16 x 16)
+5. Select **Tile Set** > **New TileSet** or select an existing TileSet
+
+## How to Set Up a TileSet
+1. Click the TileMap node
+2. Click on **Tile Set** > **TileSet**
+3. In the bottom **TileSet** menu, press the **Add Texture(s) to TileSet.** button (Looks like a box with a +)
+4. Select a tileset image file
+5. In the bottom menu, select **New Autotile**
+6. Click the **Enable snap and show grid** button (Looks like a grid with a magnet) and drag across the texture
+7. In the right menu, set **Snap Options** > **Step** to the desired size (This game uses 16 x 16), and redraw the snap region to better fit the texture
+8. Click inside the texture to select the region
+9. In the right menu, set **Selected Tile** > **Subtile Size** to the desired size (This game uses 16 x 16)
+10. In the right menu, select **Autotile Bitmask Mode** > **3X3 (minimal)**
+11. In the bottom menu, select the **Bitmask** tab
+12. For each tile in the texture, select what tiles must exist to create that tile. Each tile will be split into a 3x3 grid with the center square in the grid being the selected tile. For example, if the top left tile is being set, the middle grid square must be selected since it is the current tile, and the grid squares to the right, bottom, and bottom right must be selected since there need to be other tiles on those sides to produce the top left tile. For a completed TileSet, [click here](https://youtu.be/v75IMavnRUs?list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&t=1142)
+13. Click the TileMap node
+14. Select the desired TileSet in the right menu
+15. Draw the paths in the editor window
+
+## How to Set the Icon of a TileSet
+1. Click the TileMap node
+2. Click on **Tile Set** > **TileSet**
+3. In the bottom **TileSet** menu, press the **Icon** tab
+4. Select the tile that should be the icon
