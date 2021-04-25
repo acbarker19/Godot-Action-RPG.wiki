@@ -23,3 +23,23 @@ Make sure objects' base areas are set up for correct YSorting. For example, the 
 1. Click the object's Open in Editor button (Looks like movie clapperboard)
 2. Select the **Sprite**, **CollisionShape2D**, and other relevant child nodes
 3. Move the selected nodes up or down so the base area is on the scene's origin. With the player example, the player's feet would be over the scene's origin.
+
+## How to Create a Repeating Background Using Sprite Nodes
+This is a longer method but is the way repeating textures are originally meant to be set up.
+1. Click the World node
+2. Select **Add Child Node**
+3. Select **Sprite**
+4. In the right menu, uncheck **Offset** > **Centered**
+5. In the right menu, check **Region** > **Enabled**
+6. Expand the texture to the desired size using the handles in the editor window, the handles in the **TextureRegion** tab of the bottom menu, the **Transform** > **Position** and **Region** > **Rect** values in the right menu
+7. Click the sprite texture file in the bottom left menu
+8. Select the **Import** tab in the top left menu
+9. Select **Flags** > **Repeat** to **Enabled** and reimport
+
+## How to Create a Repeating Background Using TextureRect Nodes
+This is a quicker method but possibly has drawbacks due to it being a control node mainly meant for UI.
+1. Click the World node
+2. Select **Add Child Node**
+3. Select **TextureRect**
+4. Drag the texture file from the bottom left menu to **Texture** in the right menu
+5. In the right menu, select **Stretch Mode** > **Tile**
