@@ -65,3 +65,8 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [How to Set Up a TileSet](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-set-up-a-tileset)
   * [How to Set the Icon of a TileSet](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-set-the-icon-of-a-tileset)
 * [Additional Video About Using Tilesetter to Create TileSet Textures](https://www.youtube.com/watch?v=SI3mZ3ynrTw)
+
+## [Episode 8: Collisions with Autotiles](https://www.youtube.com/watch?v=RPgTlxb7Bno&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=8)
+* Environment
+  * [How to Add Collisions to a TileSet](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-add-collisions-to-a-tileset)
+  * [Other TileSet Options](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-add-collisions-to-a-tileset)
