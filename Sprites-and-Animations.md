@@ -109,3 +109,13 @@ When the object moves diagonally, the animation direction may be inconsistent, s
 3. Select the desired animation in the graph
 4. For any direction that you do not want to show at diagonals, make the axis 1.1 and drag the point all the way to the edge. For example, if you always want left and right animations when moving diagonally, then you would make both Y axes equal 1.1 and drag the top and bottom points all the way to the edge.
 This method works because the animation will prioritize lower values, so by setting the least desired animations to higher values, they will not be triggered unless you are much closer to their value.
+
+## Wait For Scene to Load Before Running Animation
+1. Open the object's scene
+2. Select an **AnimationTree** node
+3. In the right menu, make sure **Active** is not checked
+4. In the object's script, add the following:
+```
+func _ready():
+	animationTree.active = true
+```
