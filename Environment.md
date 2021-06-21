@@ -73,5 +73,13 @@ TileMaps are used to quickly draw areas of the background that can be programmat
 ## How to Set the Icon of a TileSet
 1. Click the TileMap node
 2. Click on **Tile Set** > **TileSet**
-3. In the bottom **TileSet** menu, press the **Icon** tab
-4. Select the tile that should be the icon
+3. In the bottom **TileSet** menu, click the TileSet in the large area
+4. Press the **Icon** tab
+5. Select the tile that should be the icon
+
+## How to Add Collisions to a TileSet
+1. Click the TileMap node
+2. Click on **Tile Set** > **TileSet**
+3. In the bottom **TileSet** menu, click the TileSet in the large area
+4. Press the **Collision** tab
+5. Select the rectangle or polygon icons based on what shape is needed
