@@ -83,3 +83,10 @@ TileMaps are used to quickly draw areas of the background that can be programmat
 3. In the bottom **TileSet** menu, click the TileSet in the large area
 4. Press the **Collision** tab
 5. Select the rectangle or polygon icons based on what shape is needed
+
+## Other TileSet Options
+The following TileSet options are accessible in the same way as the [collision options](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-add-collisions-to-a-tileset)
+* Occlusion: Automatically create shadows for tiles
+* Navigation: Set up navigation for AI
+* Priority: Set the odds for multiple textures that exist for one type of tile
+* Z Index: Set the height of tiles and how they overlap one another
