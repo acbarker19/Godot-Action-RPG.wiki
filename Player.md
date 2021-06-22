@@ -57,3 +57,47 @@ func _physics_process(delta):
 	else:
 		animationState.travel("Idle")
 ```
+
+## Create a State Machine to Control States the Character Can Be In
+State machines can be used to control what state an object is in, such as moving, rolling, or attacking in this game. Only one state at a time should be used for the character. To create a state machine, go inside the Player.gd script and add the following (only the relevant code is shown):
+```
+enum {
+	MOVE,
+	ROLL,
+	ATTACK
+}
+
+var state = MOVE
+
+func _physics_process(delta):
+	match state:
+		MOVE:
+			move_state(delta)
+		ROLL:
+			roll_state(delta)
+		ATTACK:
+			attack_state(delta)
+
+func move_state(delta):
+	// code for controlling movement
+	
+	// since MOVE is the default state, if must determine what the next state is
+	if Input.is_action_just_pressed("attack"):
+		state = ATTACK
+	elif Input.is_action_just_pressed("roll"):
+		state = ROLL
+	
+func attack_state(delta):
+	// velocity must be set to zero to avoid character moving slightly after the attack animation is finished
+	velocity = Vector2.ZERO
+	animationState.travel("Attack")
+
+func roll_state(delta):
+	// velocity must be set to zero to avoid character moving slightly after the roll animation is finished
+	velocity = Vector2.ZERO
+	animationState.travel("Roll")
+
+func animation_finished():
+	state = MOVE
+```
+The state should return to MOVE after the other states have completed their animation. To call **animation_finished** when the animation is complete, see [Call a Function During an Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#call-a-function-during-an-animation). There must also be [transitions between animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-transitions-between-animations).
