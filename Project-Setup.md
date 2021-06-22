@@ -33,3 +33,9 @@ The options for aspect ratios can be [read about here](https://docs.godotengine.
 3. Next the an action, press the **Add Event** button (Looks like a plus icon)
 4. Click **Key**
 5. Press the desired key
+
+## Add Custom Actions
+1. In the Godot top menu, press **Projects** > **Project Settings...**
+2. Click the **Input Map** tab
+3. Type a name in the top textbox and click **Add**
+4. [Add input keys](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-custom-keys-for-actions)
