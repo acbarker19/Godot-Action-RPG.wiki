@@ -70,3 +70,13 @@ The following is a breakdown of what is learned in each episode. This includes t
 * Environment
   * [How to Add Collisions to a TileSet](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-add-collisions-to-a-tileset)
   * [Other TileSet Options](https://github.com/acbarker19/Godot-Action-RPG/wiki/Environment#how-to-add-collisions-to-a-tileset)
+
+## [Episode 9: Attacking Animation + State Machines](https://www.youtube.com/watch?v=0nd1zNiy0C4&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=9)
+* Player
+  * [Create a State Machine to Control States the Character Can Be In](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#create-a-state-machine-to-control-states-the-character-can-be-in)
+* Project Setup
+  * [Add Custom Keys for Actions](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-custom-keys-for-actions)
+  * [Add Custom Actions](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-custom-actions)
+* Sprites and Animations
+  * [Wait For Scene to Load Before Running Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#wait-for-scene-to-load-before-running-animation)
+  * [Call a Function During an Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#call-a-function-during-an-animation)
