@@ -26,3 +26,10 @@ The options for aspect ratios can be [read about here](https://docs.godotengine.
 * Keep Width: The aspect ratio is preserved, the game is centered horizontally in the window, and black bars are added to the sides if the height is too short, but the content is expanded downwards if the window is too tall
 * Keep Height: The aspect ratio is preserved, the game is centered vertically in the window, and black bars are added to the top and bottom if the width is too short, but the content is expanded to the right if the window is too wide
 * Expand: The aspect ration is preserved, but the content is expanded downwards or to the right if the window is too tall or too wide
+
+## Add Custom Keys for Actions
+1. In the Godot top menu, press **Projects** > **Project Settings...**
+2. Click the **Input Map** tab
+3. Next the an action, press the **Add Event** button (Looks like a plus icon)
+4. Click **Key**
+5. Press the desired key
