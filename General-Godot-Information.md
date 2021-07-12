@@ -57,3 +57,6 @@ This can be shortened to the following:
 `onready var variableName = $NodeName`
 
 **onready** will wait for the object to completely load. **$** will allow you to access an object's child node.
+
+## _physics_process() vs. _process()
+Both functions can be run inside a KinematicBody2D to create a repeating action based on delta time. **_process()** will have variable delta time and should be used in most cases. **_physics_process()** has a constant delta and is used after a physics event has occurred. This would be useful for things related to the actual KinematicBody2D, such as getting the object's position.
