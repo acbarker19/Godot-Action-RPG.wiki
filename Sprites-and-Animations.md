@@ -128,3 +128,33 @@ func _ready():
 5. Select the object's node that has the attached script
 6. Right click in the area below the desired keyframe and select **Insert Key**
 7. Select the desired function
+
+## Add an AnimatedSprite for Basic Animation
+1. Open the object's scene
+2. Add an **AnimatedSprite** node
+3. In the right menu, select **Frames** > **New SpriteFrames**
+4. In the bottom menu, rename **default** to the name of the animation
+5. Select the **Speed (FPS)** of the animation
+6. Click the **Add Frames from a Sprite Sheet** button (Looks like a grid)
+7. Select the image that represents the sprite sheet
+8. Select the number of horizontal and vertical frames in the sprite sheet
+9. Click on each of the frames that are part of this animation
+10. Depending on the desired effect, turn on/off the **Playing** and **Centered** checkboxes in the right menu and the **Loop** toggle in the bottom menu
+
+## Control an AnimatedSprite within an Object
+1. Open the object's scene
+2. Open the object's script
+3. Wherever desired, add the following to play the animation:
+```
+animatedSprite.frame = 0   // this is in the case that the animation is starting on the last frame instead of the first
+animatedSprite.play("ANIMATION_NAME")
+```
+
+## Do Something When AnimatedSprite is Done Animating
+1. Open the object's scene
+2. Select the **AnimatedSprite** node
+3. In the right menu, select **Node** at the top
+4. Double click **animation_finished()**
+5. If desired, rename the **Receiver Method**
+6. Click **Connect**
+7. Add the desired code to the new function
