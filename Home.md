@@ -80,3 +80,13 @@ The following is a breakdown of what is learned in each episode. This includes t
 * Sprites and Animations
   * [Wait For Scene to Load Before Running Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#wait-for-scene-to-load-before-running-animation)
   * [Call a Function During an Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#call-a-function-during-an-animation)
+
+## [Episode 10: Signals + Instancing Scenes in Code](https://www.youtube.com/watch?v=1mI04gPhd3E&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=10)
+* General Godot Information
+  * [_physics_process() vs. _process()](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#_physics_process-vs-_process)
+  * [queue_free()](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#queue_free)
+* Sprites and Animations
+  * [Add an AnimatedSprite for Basic Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#add-an-animatedsprite-for-basic-animation)
+  * [Control an AnimatedSprite within an Object](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#control-an-animatedsprite-within-an-object)
+  * [Do Something When AnimatedSprite is Done Animating](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#do-something-when-animatedsprite-is-done-animating)
+  * [Play an Animation and Destroy an Object](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#play-an-animation-and-destroy-an-object)
