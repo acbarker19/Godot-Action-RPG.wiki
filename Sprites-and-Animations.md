@@ -144,10 +144,18 @@ func _ready():
 ## Control an AnimatedSprite within an Object
 1. Open the object's scene
 2. Open the object's script
-3. Wherever desired, add the following to play the animation:
+3. Add the following to the top of the script:
+```
+onready var animatedSprite = $ANIMATEDSPRITE_NODE_NAME
+```
+4. Wherever desired, add the following to play the animation:
 ```
 animatedSprite.frame = 0   // this is in the case that the animation is starting on the last frame instead of the first
 animatedSprite.play("ANIMATION_NAME")
+```
+5. Wherever desired, add the following to stop the animation:
+```
+animatedSprite.stop()
 ```
 
 ## Do Something When AnimatedSprite is Done Animating
@@ -158,3 +166,22 @@ animatedSprite.play("ANIMATION_NAME")
 5. If desired, rename the **Receiver Method**
 6. Click **Connect**
 7. Add the desired code to the new function
+
+## Play an Animation and Destroy an Object
+1. Create a new **Node2D** for the animated effect
+2. [Add an **AnimatedSprite** node](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#add-an-animatedsprite-for-basic-animation)
+3. [When the animation is complete](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#do-something-when-animatedsprite-is-done-animating), call **queue_free()** to remove the animated effect
+4. In the effect's script, [play the animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#control-an-animatedsprite-within-an-object) in the **_ready()** function
+5. Open the script for the object that will be destroyed
+6. Add the following code to play the animation and destroy the object (in this example, the object will destroy itself if the user is attacking):
+```
+func _process(delta):
+	if Input.is_action_just_pressed("attack"):
+		var EffectObjectName = load("res://Effects/EffectObjectName.tscn")   // drag the effect file into the load() function to easily get the correct path
+		var localEffect = EffectObjectName.instance()
+		var world = get_tree().current_scene   // gets the uppermost world node
+		world.add_child(localEffect)
+		grassEffect.global_position = global_position   // adds the destruction animation in the same position as the current object
+		
+		queue_free()   // destroys the current object
+```
