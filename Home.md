@@ -95,4 +95,5 @@ The following is a breakdown of what is learned in each episode. This includes t
 * General Godot Information
   * [Area2D](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#area2d)
 * Interactions
-  * [Add a Hurtbox and Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hurtbox-and-hitbox)
+  * [Create a Hurtbox and Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-hurtbox-and-hitbox)
+  * [Add a Hurtbox to an Object](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hurtbox-to-an-object)
