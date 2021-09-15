@@ -58,3 +58,4 @@ func _on_Hurtbox_area_entered(area):
 6. In the bottom menu, move to the frame where the Hitbox should be disabled
 7. In the right menu, select **CollisionShape2D**, check **Disabled**, and click the key icon next to it
 8. Add more keys to other frames or animations
+9. If the hitbox should be disabled at launch, move off of any other keyframes, and check **Disabled** 
