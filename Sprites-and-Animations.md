@@ -175,6 +175,7 @@ animatedSprite.stop()
 7. Add the desired code to the new function
 
 ## Play an Animation and Destroy an Object
+This explanation uses a separate node for the animation effect that replaces the original node, but it is possible to do this inside the original node as well.
 1. Create a new **Node2D** for the animated effect
 2. [Add an **AnimatedSprite** node](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#add-an-animatedsprite-for-basic-animation)
 3. [When the animation is complete](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#do-something-when-animatedsprite-is-done-animating), call **queue_free()** to remove the animated effect
