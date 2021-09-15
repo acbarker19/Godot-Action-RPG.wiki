@@ -92,5 +92,7 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Play an Animation and Destroy an Object](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#play-an-animation-and-destroy-an-object)
 
 ## [Episode 11: Melee attacks with Hurtboxes and Hitboxes](https://www.youtube.com/watch?v=vDbEfmPcv-Q&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=11)
+* General Godot Information
+  * [Area2D](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#area2d)
 * Interactions
   * [Add a Hurtbox and Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hurtbox-and-hitbox)
