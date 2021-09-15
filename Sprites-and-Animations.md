@@ -193,3 +193,4 @@ func _process(delta):
 		
 		queue_free()   // destroys the current object
 ```
+For a better way to play an animation and destroy an object, consider using a hitbox and [a hurtbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#do-something-when-a-hurtbox-is-interacted-with).
