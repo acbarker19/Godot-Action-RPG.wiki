@@ -97,3 +97,4 @@ The following is a breakdown of what is learned in each episode. This includes t
 * Interactions
   * [Create a Hurtbox and Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-hurtbox-and-hitbox)
   * [Add a Hurtbox to an Object](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hurtbox-to-an-object)
+  * [Do Something When a Hurtbox is Interacted With](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#do-something-when-a-hurtbox-is-interacted-with)
