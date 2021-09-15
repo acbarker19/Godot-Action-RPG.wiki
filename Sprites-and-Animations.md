@@ -55,6 +55,13 @@ Note that **$AnimationPlayer** may be named differently if you have renamed the 
 ## Adding Basic Animations to AnimationTrees
 1. Open the object's scene
 2. Select an **AnimationTree** node
+3. In the bottom menu, right click, and select **Add Animation** and select an animation
+4. Repeat step 3 to add another animation
+5. In the bottom menu, select **Connect Nodes** (looks like an arrow pointing right)
+6. Click on one animation and drag a connection to the other animation
+7. Click on a connection and add options
+  * **Auto Advance** will automatically transition one animation to another
+  * **Switch Mode** will choose when an animation will transition
 
 ## Adding Complex Animations that Handle Directions to AnimationTrees
 1. Open the object's scene
