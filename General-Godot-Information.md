@@ -63,3 +63,6 @@ Both functions can be run inside a KinematicBody2D to create a repeating action 
 
 ## queue_free()
 **queue_free()** will remove an object from a scene and delete its children.
+
+## Area2D
+**Area2D** nodes require a child **CollisionShape2D**. It is useful for detecting collisions when something passes in or out of a space.
