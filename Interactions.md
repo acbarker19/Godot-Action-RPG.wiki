@@ -33,3 +33,18 @@ func _on_Hurtbox_area_entered(area):
 	create_effect()
 	queue_free()   // destroys the current object
 ```
+
+Move a Hitbox During an Animation
+1. 1. Open an object's scene
+2. In the left menu, add a **Position2D** node and rename it to **HitboxPivot**
+3. Position **HitboxPivot** where desired
+4. Drag the Hitbox into **HitboxPivot** to make it a child
+5. In the left menu, click on **AnimationPlayer** to open the animation menu at the bottom
+6. Select a good frame to represent the animation
+7. In the left menu, click on the Hitbox
+8. Position the Hitbox where desired
+  * If needed, click the Hitbox's **CollisionShape2D** and click the **Shape** in the right menu to change the radius or height
+9. In the left menu, select **HitboxPivot**
+10. In the right menu, select **Node2D** > **Transform** and click the key icon next to the **Position**, **Rotation Degrees**, and/or **Scale**
+11. Make sure the key is moved to the first frame in the bottom menu
+12. Add more keys to other frames or animations
