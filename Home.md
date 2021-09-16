@@ -94,6 +94,7 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 11: Melee attacks with Hurtboxes and Hitboxes](https://www.youtube.com/watch?v=vDbEfmPcv-Q&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=11)
 * General Godot Information
   * [Area2D](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#area2d)
+  * [Collision Layers vs Collision Masks](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#collision-layers-vs-collision-masks)
 * Interactions
   * [Create a Hurtbox and Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-hurtbox-and-hitbox)
   * [Add a Hitbox or Hurtbox to an Object](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hitbox-or-hurtbox-to-an-object)
