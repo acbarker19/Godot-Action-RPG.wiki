@@ -17,7 +17,7 @@ const FRICTION = 10
 
 var velocity = Vector2.ZERO
 
-func _process(delta):
+func _physics_process(delta):
 	var input_vector = Vector2.ZERO
 	input_vector.x = Input.get_action_strength("ui_right") - Input.get_action_strength("ui_left")
 	input_vector.y = Input.get_action_strength("ui_down") - Input.get_action_strength("ui_up")
@@ -49,7 +49,7 @@ Once you have [created an AnimationTree](https://github.com/acbarker19/Godot-Act
 onready var animationTree = $AnimationTree
 onready var animationState = animationTree.get("parameters/playback")
 
-func _process(delta):
+func _physics_process(delta):
 	if input_vector != Vector2.ZERO:
 		animationTree.set("parameters/Idle/blend_position", input_vector)
 		animationTree.set("parameters/Run/blend_position", input_vector)
@@ -69,7 +69,7 @@ enum {
 
 var state = MOVE
 
-func _process(delta):
+func _physics_process(delta):
 	match state:
 		MOVE:
 			move_state(delta)
