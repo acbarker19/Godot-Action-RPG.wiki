@@ -66,3 +66,8 @@ Both functions can be run inside a KinematicBody2D to create a repeating action 
 
 ## Area2D
 **Area2D** nodes require a child **CollisionShape2D**. It is useful for detecting collisions when something passes in or out of a space.
+
+## Collision Layers vs Collision Masks
+* Collision layers describe what layer a collidable object is on.
+* Collision masks describe what layer a collidable object can collide with.
+For example, a player would be on the Player layer, and they would have a World mask. This would mean any other objects that have a Player mask will collide with a player, and the player will collide with any other objects that have a World layer.
