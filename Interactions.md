@@ -59,3 +59,29 @@ func _on_Hurtbox_area_entered(area):
 7. In the right menu, select **CollisionShape2D**, check **Disabled**, and click the key icon next to it
 8. Add more keys to other frames or animations
 9. If the hitbox should be disabled at launch, move off of any other keyframes, and check **Disabled** 
+
+## Add Layers to Determine What Objects Can Affect Other Objects' Hurtboxes
+1. In the top window Menu, select **Project** > *Project Settings...**
+2. In the left menu of the popup, select **Layer Names** > **2D Physics**
+3. For layers 1-4, add "World", "Player", "PlayerHurtbox", and "EnemyHurtbox"
+4. Close the popup
+
+## Add Layer Collision to Hitboxes and Hurtboxes
+1. Open the Hurtbox scene
+2. In the left menu, select the **Area2D** Hurtbox node
+3. In the right menu, deselect all boxes under **Collision** > **Layer** and **Mask**
+4. Repeat steps 1-3 for Hitbox
+5. Open a desired hurtbox object's scene
+6. In the left menu, click the **Area2D** Hurtbox node
+7. In the right menu, set **Collision** > **Layer** to EnemyHurtbox (the fourth box) and **Mask** to nothing
+8. Open a desired hitbox object's scene
+6. In the left menu, click the **Area2D** Hitbox node
+7. In the right menu, set **Collision** > **Layer** to nothing and **Mask** to EnemyHurtbox (the fourth box)
+
+## Add Layer Collisions for the Player and the World
+1. Open the Player scene
+2. In the left menu, select the **KinematicBody2D** Player node
+3. In the right menu, set **Collision** > **Layer** to Player (the second box) and **Mask** to World (the first box)
+4. Open the World scene or a world object's scene
+5. In the left menu, select the object's collidable node
+6. In the right menu, set **Collision** > **Layer** to World (the first box) and **Mask** to nothing
