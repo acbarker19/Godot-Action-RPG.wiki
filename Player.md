@@ -97,7 +97,37 @@ func roll_state(delta):
 	velocity = Vector2.ZERO
 	animationState.travel("Roll")
 
-func animation_finished():
+func attack_animation_finished():
 	state = MOVE
 ```
 The state should return to MOVE after the other states have completed their animation. To call **animation_finished** when the animation is complete, see [Call a Function During an Animation](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#call-a-function-during-an-animation). There must also be [transitions between animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-transitions-between-animations).
+
+## Add the Ability to Roll
+1. [Create animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-add-an-animation-to-an-object) for rolling and [add them to the player's **AnimationTree**](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#adding-complex-animations-that-handle-directions-to-animationtrees)
+2. [Add a custom action](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-custom-actions) for rolling
+3. Go inside the Player.gd script and add the following to the state machine as shown in [the state machine tutorial](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#create-a-state-machine-to-control-states-the-character-can-be-in) (only the relevant code is shown):
+```
+const ROLL_SPEED = 120
+
+var roll_vector = Vector2.DOWN
+
+func move_state(delta):
+	// code for controlling movement
+
+	if input_vector != Vector2.ZERO:
+		roll_vector = input_vector
+	// code for setting animationTree animations and handing inputs - make sure Roll is set up like Attack
+	
+func roll_state(delta):
+	velocity = roll_vector * ROLL_SPEED
+	animationState.travel("Roll")
+	move()
+
+func move():
+	velocity = move_and_slide(velocity)
+
+func roll_animation_finished():
+	velocity = velocity * 0.8
+	state = MOVE
+```
+4. [Call the roll_animation_finished() function on the last frame of the animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#call-a-function-during-an-animation)
