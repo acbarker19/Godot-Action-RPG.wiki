@@ -131,7 +131,7 @@ func _ready():
 1. Open the object's scene
 2. Select an **AnimationPlayer** node
 3. In the bottom menu, navigate to the keyframe that should call the function
-4. Click the **Add Track** button and select *Call Method Track**
+4. Click the **Add Track** button and select **Call Method Track**
 5. Select the object's node that has the attached script
 6. Right click in the area below the desired keyframe and select **Insert Key**
 7. Select the desired function
