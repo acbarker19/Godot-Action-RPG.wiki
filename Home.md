@@ -104,3 +104,7 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Add Layers to Determine What Objects Can Affect Other Objects' Hurtboxes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layers-to-determine-what-objects-can-affect-other-objects-hurtboxes)
   * [Add Layer Collision to Hitboxes and Hurtboxes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layer-collision-to-hitboxes-and-hurtboxes)
   * [Add Layer Collisions for the Player and the World](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layer-collisions-for-the-player-and-the-world)
+
+## [Episode 12: Roll State](https://www.youtube.com/watch?v=GWBt1LV9An0&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=12)
+* Player
+  * [Add the Ability to Roll](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#add-the-ability-to-roll)
