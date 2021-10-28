@@ -108,3 +108,6 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 12: Roll State](https://www.youtube.com/watch?v=GWBt1LV9An0&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=12)
 * Player
   * [Add the Ability to Roll](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#add-the-ability-to-roll)
+## [Episode 13: Knockback and Enemy Bat](https://www.youtube.com/watch?v=mm4D1ETclAc&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=13)
+* Enemies
+  * [How to Create the Enemy Bat](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-create-the-enemy-bat)
