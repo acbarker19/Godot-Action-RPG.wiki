@@ -15,3 +15,35 @@
 2. [Add a hurtbox)(https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hitbox-or-hurtbox-to-an-object)
 3. [Set the hurtbox's **Layer** and **Mask**](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layer-collision-to-hitboxes-and-hurtboxes)
 4. [Add a function when the bat is hurt](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#do-something-when-a-hurtbox-is-interacted-with)
+
+## Add Knockback When an Enemy is Attacked
+Add the following code to the **Bat** script:
+```
+var knockback = Vector2.ZERO
+
+func _physics_process(delta):
+	knockback = knockback.move_toward(Vector2.ZERO, 200 * delta)
+	knockback = move_and_slide(knockback)
+
+func _on_Hurtbox_area_entered(area):
+	knockback = area.knockback_vector * 120
+```
+Add a script to any hitbox that will knock back the bat with the following code (in this project, this is applied to the **SwordHitbox**):
+```
+var knockback_vector = Vector2.ZERO
+```
+Add the following code to any object that will control the hitbox (in this project, this is applied to the **Player**):
+```
+onready var objectHitbox = $DesiredHitboxForObject
+
+func _ready():
+	objectHitbox.knockback_vector = roll_vector
+
+func move_state(delta):
+	var input_vector = Vector2.ZERO
+	// code to set input_vector...
+	
+	if input_vector != Vector2.ZERO:
+		roll_vector = input_vector
+		objectHitbox.knockback_vector = input_vector
+```
