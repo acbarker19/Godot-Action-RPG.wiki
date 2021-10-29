@@ -16,7 +16,7 @@
 3. [Set the hurtbox's **Layer** and **Mask**](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layer-collision-to-hitboxes-and-hurtboxes)
 4. [Add a function when the bat is hurt](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#do-something-when-a-hurtbox-is-interacted-with)
 
-## Add Knockback When an Enemy is Attacked
+## Add Knockback When the Enemy Bat is Attacked
 Add the following code to the **Bat** script:
 ```
 var knockback = Vector2.ZERO
