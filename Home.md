@@ -111,3 +111,5 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 13: Knockback and Enemy Bat](https://www.youtube.com/watch?v=mm4D1ETclAc&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=13)
 * Enemies
   * [How to Create the Enemy Bat](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-create-the-enemy-bat)
+  * [Allow Enemy Bat to be Attacked](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#allow-enemy-bat-to-be-attacked)
+  * [Add Knockback When the Enemy Bat is Attacked](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#add-knockback-when-the-enemy-bat-is-attacked)
