@@ -108,8 +108,15 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 12: Roll State](https://www.youtube.com/watch?v=GWBt1LV9An0&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=12)
 * Player
   * [Add the Ability to Roll](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#add-the-ability-to-roll)
+
 ## [Episode 13: Knockback and Enemy Bat](https://www.youtube.com/watch?v=mm4D1ETclAc&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=13)
 * Enemies
   * [How to Create the Enemy Bat](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-create-the-enemy-bat)
   * [Allow Enemy Bat to be Attacked](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#allow-enemy-bat-to-be-attacked)
   * [Add Knockback When the Enemy Bat is Attacked](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#add-knockback-when-the-enemy-bat-is-attacked)
+
+## [Episode 14: Enemy Stats + Export Variables + Setget](https://www.youtube.com/watch?v=srQz4Ix8rZM&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=14)
+* Enemies
+  * [How to Create Enemy Stats](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-create-enemy-stats)
+* General Godot Information
+  * [Export Var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
