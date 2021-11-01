@@ -47,3 +47,14 @@ func move_state(delta):
 		roll_vector = input_vector
 		objectHitbox.knockback_vector = input_vector
 ```
+
+## How to Create Enemy Stats
+1. Create a new scene using the + icon near the top middle of the screen
+2. In the left menu, select **Other Node** and add a **Node** to the scene
+3. Save the scene as **Stats.tscn**
+4. Add a script to the **Node**
+5. Add the following code and anything additional that would apply to all enemies:
+```
+var max_health = 1
+var health = max_health
+```
