@@ -56,7 +56,7 @@ func move_state(delta):
 5. Add the following code and anything additional that would apply to all enemies:
 ```
 export(int) var max_health = 1
-var health = max_health
+onready var health = max_health   // onready will make sure health is equal to whatever value is set for the scene that implements Stats rather than the initial max_health value of 1
 ```
 Look in General Godot Information to see the explanation for [export var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
 
