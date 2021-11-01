@@ -76,3 +76,26 @@ For example, a player would be on the Player layer, and they would have a World 
 Using `export var var_name` will allow a variable to be edited within the scene editor whenever one scene is attached to another. For example, the **Stats** scene has `export var max_health`. If **Stats** is attached as a node to an enemy scene, the `max_health` variable can be changed in the right menu under **Script Variables** > **Max Health**.
 
 An important thing to note is that exported variables can be edited as the game is running, so they can be fine-tweaked during gameplay.
+
+## SetGet
+When declaring a variable, `setget` can be added to attach getter an setter functions that are accessed whenever the variable is. For example, a class could have the following:
+```
+var some_value = 1 getset set_some_value, get_some_value
+
+func set_some_value(value):
+	some_value = value
+
+
+func get_some_value():
+	return some_value
+```
+With a variable initialized this way, the variable can be retrieved and updated by simply accessing the variable like the following:
+```
+some_object.some_value = 5
+some_other_value = some_object.some_value
+```
+This is particularly useful for getters or setters that have more logic to them. One of the functions can also be skipped in the following way:
+```
+var some_value = 1 getset set_some_value
+var some_value_2 = 2 getset , get_some_value
+```
