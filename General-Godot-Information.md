@@ -74,3 +74,5 @@ For example, a player would be on the Player layer, and they would have a World 
 
 ## Export Var
 Using `export var var_name` will allow a variable to be edited within the scene editor whenever one scene is attached to another. For example, the **Stats** scene has `export var max_health`. If **Stats** is attached as a node to an enemy scene, the `max_health` variable can be changed in the right menu under **Script Variables** > **Max Health**.
+
+An important thing to note is that exported variables can be edited as the game is running, so they can be fine-tweaked during gameplay.
