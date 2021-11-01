@@ -99,3 +99,24 @@ This is particularly useful for getters or setters that have more logic to them.
 var some_value = 1 getset set_some_value
 var some_value_2 = 2 getset , get_some_value
 ```
+
+## Call Down/Signal Up
+When a node is interacting with a child node, it should call down in the following way:
+```
+var child = $ChildNode
+
+child.some_value = 1
+```
+When a node is interacting with a parent node, it should signal up to the parent. In the child script, add the following:
+```
+signal some_signal
+
+// whenever it needs to interact with the parent, add the following
+emit_signal("some_signal")
+```
+To receive the signal in the parent node, do the following:
+1. In the left menu, select the child node
+2. In the right menu, open the **Node** tab
+3. Double click the signal that should be observed
+4. Click **Connect** in the popup
+5. Inside the newly created function in the parent, add the code that is needed to interpret the child's changes
