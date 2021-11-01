@@ -123,3 +123,4 @@ The following is a breakdown of what is learned in each episode. This includes t
 * General Godot Information
   * [Export Var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
   * [SetGet](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#setget)
+  * [Call Down/Signal Up](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#call-downsignal-up)
