@@ -55,6 +55,18 @@ func move_state(delta):
 4. Add a script to the **Node**
 5. Add the following code and anything additional that would apply to all enemies:
 ```
-var max_health = 1
+export(int) var max_health = 1
 var health = max_health
 ```
+Look in General Godot Information to see the explanation for [export var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
+
+## How to Add Stats to the Bat Enemy
+1. Open the **Bat** scene and select the **Bat** parent node
+2. In the left menu, click the **Instance a scene file as a Node** button (Looks like a chain)
+3. Select **Stats**
+4. Inside the **Bat** script, add the following:
+```
+onready var stats = $Stats
+```
+5. In the scene editor, select the **Stats** node
+6. In the right menu, increase **Script Variables** > **Max Health** to the desired amount
