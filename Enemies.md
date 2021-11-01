@@ -70,3 +70,31 @@ onready var stats = $Stats
 ```
 5. In the scene editor, select the **Stats** node
 6. In the right menu, increase **Script Variables** > **Max Health** to the desired amount
+
+## How to Update Bat Health When Hit
+1. In the **Bat** script, add the following:
+```
+func _on_Hurtbox_area_entered(area):
+	stats.health -= 1
+```
+2. In the **Stats** script, add the following:
+```
+onready var health = max_health setget set_health
+
+signal no_health
+
+func set_health(value):
+	health = value
+	if (health <= 0):
+		emit_signal("no_health")
+```
+3. Click on the **Stats** node withing the **Bat** scene
+4. In the right menu, open the **Node** tab and double click **Stats.gd** > **no_health()**
+5. In the popup, click **Connect**
+6. In the **Bat** script, add the following to the newly created signal function:
+```
+func _on_Stats_no_health():
+	queue_free()
+```
+
+Visit the General Godot Information page for an [explanation of setget](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#setget)
