@@ -75,7 +75,7 @@ onready var stats = $Stats
 1. In the **Bat** script, add the following:
 ```
 func _on_Hurtbox_area_entered(area):
-	stats.health -= 1
+	stats.health -= area.damage
 ```
 2. In the **Stats** script, add the following:
 ```
