@@ -121,3 +121,4 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [How to Add Stats to the Bat Enemy](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-add-stats-to-the-bat-enemy)
 * General Godot Information
   * [Export Var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
+  * [SetGet](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#setget)
