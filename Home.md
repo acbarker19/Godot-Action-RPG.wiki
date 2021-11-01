@@ -118,5 +118,6 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 14: Enemy Stats + Export Variables + Setget](https://www.youtube.com/watch?v=srQz4Ix8rZM&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=14)
 * Enemies
   * [How to Create Enemy Stats](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-create-enemy-stats)
+  * [How to Add Stats to the Bat Enemy](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#how-to-add-stats-to-the-bat-enemy)
 * General Godot Information
   * [Export Var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
