@@ -201,3 +201,22 @@ Sometimes a bug occurs where one animation in an **AnimationTree** will be facin
 2. In the left menu, select the scene's **AnimationTree** node
 3. In the right menu, change all of the values under **Parameters** to have the same X and Y values
 4. Make sure that any animation that is instantiated in code has the same direction
+
+## How to Make the Destroy Animation Reusable
+1. Create the following script called **Effect.gd**:
+```
+extends AnimatedSprite
+
+func _ready():
+	connect("animation_finished", self, "_on_animation_finished")
+	frame = 0
+	play("Animate")
+
+
+func _on_animation_finished():
+	queue_free()
+```
+2. Whenever an object should have a destruction animation, create a new scene called **SomeObjectEffect** by pressing the + button in the top right
+3. In the left menu, select **Other Node** and choose an **AnimatedSprite** node
+4. [Set up the **AnimatedSprite**](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#add-an-animatedsprite-for-basic-animation) as needed
+4. Drag the **Effect.gd** script from the bottom left menu to the **AnimatedSprite** node
