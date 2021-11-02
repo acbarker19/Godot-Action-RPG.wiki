@@ -120,3 +120,13 @@ To receive the signal in the parent node, do the following:
 3. Double click the signal that should be observed
 4. Click **Connect** in the popup
 5. Inside the newly created function in the parent, add the code that is needed to interpret the child's changes
+
+## How to Add Something Programmatically to the World Scene
+It may be useful to add something to the world scene through code. To do this, add the following:
+```
+var objectName = load("res://Folder/ObjectName.tscn")
+var world = get_tree().current_scene
+world.add_child(objectName)
+objectName.global_position = global_position
+```
+If the object can be created at a point relative to the parent node, it may be better to get the parent instead of the world.
