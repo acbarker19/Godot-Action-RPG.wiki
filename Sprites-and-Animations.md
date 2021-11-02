@@ -183,9 +183,12 @@ This explanation uses a separate node for the animation effect that replaces the
 5. Open the script for the object that will be destroyed
 6. Add the following code to play the animation and destroy the object (in this example, the object will destroy itself if the user is attacking):
 ```
+const EffectObjectName = preload("res://Effects/EffectObjectName.tscn")   // this will try to preload the effect and share resources
+   // drag the effect file into the load() function to easily get the correct path
+
 func _process(delta):
 	if Input.is_action_just_pressed("attack"):
-		var EffectObjectName = load("res://Effects/EffectObjectName.tscn")   // drag the effect file into the load() function to easily get the correct path
+		var EffectObjectName = load("res://Effects/EffectObjectName.tscn")
 		var localEffect = EffectObjectName.instance()
 		var world = get_tree().current_scene   // gets the uppermost world node
 		world.add_child(localEffect)
@@ -209,7 +212,6 @@ extends AnimatedSprite
 
 func _ready():
 	connect("animation_finished", self, "_on_animation_finished")
-	frame = 0
 	play("Animate")
 
 
