@@ -124,3 +124,5 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Export Var](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#export-var)
   * [SetGet](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#setget)
   * [Call Down/Signal Up](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#call-downsignal-up)
+* Interactions
+  * [How to Control the Damage of a Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#how-to-control-the-damage-of-a-hitbox)
