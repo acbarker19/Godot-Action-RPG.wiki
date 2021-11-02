@@ -128,6 +128,9 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [How to Control the Damage of a Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#how-to-control-the-damage-of-a-hitbox)
 
 ## [Enemy Death Effect + Bug Fixes](https://www.youtube.com/watch?v=HIPUqqUEbfA&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=15)
+* General Godot Information
+  * [How to Add Something Programmatically to the World Scene](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#how-to-add-something-programmatically-to-the-world-scene)
+  * [How to Add Something Programmatically to the Parent Scene](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#how-to-add-something-programmatically-to-the-parent-scene)
 * Sprites and Animations
   * [How to Fix a Bug Where Some Animations Face the Wrong Direction](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-fix-a-bug-where-some-animations-face-the-wrong-direction)
   * [How to Make the Destroy Animation Reusable](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-make-the-destroy-animation-reusable)
