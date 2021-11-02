@@ -194,3 +194,10 @@ func _process(delta):
 		queue_free()   // destroys the current object
 ```
 For a better way to play an animation and destroy an object, consider using [a hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#move-a-hitbox-during-an-animation) and [a hurtbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#do-something-when-a-hurtbox-is-interacted-with).
+
+## How to Fix a Bug Where Some Animations Face the Wrong Direction
+Sometimes a bug occurs where one animation in an **AnimationTree** will be facing the wrong direction when called. This can be fixed by doing the following:
+1. Open the scene for the desired object
+2. In the left menu, select the scene's **AnimationTree** node
+3. In the right menu, change all of the values under **Parameters** to have the same X and Y values
+4. Make sure that any animation that is instantiated in code has the same direction
