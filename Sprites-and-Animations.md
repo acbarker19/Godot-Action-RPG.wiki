@@ -190,8 +190,7 @@ func _process(delta):
 	if Input.is_action_just_pressed("attack"):
 		var EffectObjectName = load("res://Effects/EffectObjectName.tscn")
 		var localEffect = EffectObjectName.instance()
-		var world = get_tree().current_scene   // gets the uppermost world node
-		world.add_child(localEffect)
+		get_parent().add_child(localEffect)
 		grassEffect.global_position = global_position   // adds the destruction animation in the same position as the current object
 		
 		queue_free()   // destroys the current object
