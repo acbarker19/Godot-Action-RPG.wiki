@@ -129,7 +129,7 @@ var world = get_tree().current_scene
 world.add_child(objectName)
 objectName.global_position = global_position
 ```
-If the object can be created at a point relative to the parent node, it may be better to get the parent instead of the world.
+If the object can be created at a point relative to the parent node, it may be better to [get the parent node](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#how-to-add-something-programmatically-to-the-parent-scene) instead of the world.
 
 ## How to Add Something Programmatically to the Parent Scene
 It may be useful to add something to the parent scene through code. To do this, add the following:
