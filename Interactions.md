@@ -93,4 +93,6 @@ func _on_Hurtbox_area_entered(area):
 ```
 export var damage = 1
 ```
-4. Any specialized hitboxes (such as the **SwordHitbox** for the player) can extend the **Hitbox.gd** file instead of **Area2D**. To easily do this, delete "Area2D" from the extends line at the top of the file and drag the **Hitbox.gd** file from the bottom left file browser to after the word "extends"
+4. Any specialized hitboxes (such as the **SwordHitbox** for the player) can extend the **Hitbox.gd** file instead of **Area2D**. To easily do this, delete "Area2D" from the extends line at the top of the file and drag the **Hitbox.gd** file from the bottom left file browser to after the word "extends".
+5. Inside the scene of the desired object, select the **Hitbox** node in the left menu
+6. In the right menu, change the **Script Variables** > **Damage** to the desired value
