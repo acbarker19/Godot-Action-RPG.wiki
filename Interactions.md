@@ -85,3 +85,12 @@ func _on_Hurtbox_area_entered(area):
 4. Open the World scene or a world object's scene
 5. In the left menu, select the object's collidable node
 6. In the right menu, set **Collision** > **Layer** to World (the first box) and **Mask** to nothing
+
+## How to Control the Damage of a Hitbox
+1. Open the **Hitbox** scene
+2. Attach a script to the parent node
+3. Add the following:
+```
+export var damage = 1
+```
+4. Any specialized hitboxes (such as the **SwordHitbox** for the player) can extend the **Hitbox.gd** file instead of **Area2D**. To easily do this, delete "Area2D" from the extends line at the top of the file and drag the **Hitbox.gd** file from the bottom left file browser to after the word "extends"
