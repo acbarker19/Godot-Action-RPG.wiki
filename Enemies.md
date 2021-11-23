@@ -99,7 +99,7 @@ func _on_Stats_no_health():
 
 Visit the General Godot Information page for an [explanation of setget](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#setget)
 
-## Enemy State Machine
+## Add an Enemy State Machine
 In the **Bat** script, add the following (only relevant code is shown):
 ```
 export var ACCELERATION = 300
