@@ -157,10 +157,34 @@ func _physics_process(delta):
 			if player != null:
 				var direction = (player.global_position - global_position).normalized()
 				velocity = velocity.move_toward(direction * MAX_SPEED, ACCELERATION * delta)
+			else:
+				state = IDLE
 			
 	velocity = move_and_slide(velocity)
 
 func seek_player():
 	if playerDetectionZone.can_see_player():
 		state = CHASE
+```
+
+## Make the Bat Face the Correct Direction
+1. Open the **Bat** script
+2. Add the following:
+```
+onready var sprite = $AnimatedSprite
+
+func _physics_process(delta):
+	// knockback code
+	
+	match state:
+		IDLE:
+			// idle code
+			
+		WANDER:
+			// wander code
+			
+		CHASE:
+			// chase code
+	
+			sprite.flip_h = velocity.x < 0
 ```
