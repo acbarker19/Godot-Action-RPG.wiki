@@ -98,3 +98,34 @@ func _on_Stats_no_health():
 ```
 
 Visit the General Godot Information page for an [explanation of setget](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#setget)
+
+## Enemy State Machine
+In the **Bat** script, add the following (only relevant code is shown):
+```
+export var ACCELERATION = 300
+export var MAX_SPEED = 50
+export var FRICTION = 200
+
+enum {
+	IDLE,
+	WANDER,
+	CHASE
+}
+
+var velocity = Vector2.ZERO
+
+var state = CHASE
+
+func _physics_process(delta):
+	// knockback code
+	
+	match state:
+		IDLE:
+			velocity = velocity.move_toward(Vector2.ZERO, FRICTION * delta)
+			
+		WANDER:
+			pass
+			
+		CHASE:
+			pass
+```
