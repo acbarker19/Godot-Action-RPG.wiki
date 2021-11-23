@@ -134,3 +134,11 @@ The following is a breakdown of what is learned in each episode. This includes t
 * Sprites and Animations
   * [How to Fix a Bug Where Some Animations Face the Wrong Direction](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-fix-a-bug-where-some-animations-face-the-wrong-direction)
   * [How to Make the Destroy Animation Reusable](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#how-to-make-the-destroy-animation-reusable)
+
+## [Episode 16: Bat AI Start](https://www.youtube.com/watch?v=R0XvL3_t840&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=16)
+* Enemies
+  * [Add an Enemy State Machine](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#add-an-enemy-state-machine)
+  * [Make the Bat Detect and Chase the Player](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#make-the-bat-detect-and-chase-the-player)
+  * [Make the Bat Face the Correct Direction](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#make-the-bat-face-the-correct-direction)
+* Interactions
+  * [Create a Player Detection Zone](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-player-detection-zone)
