@@ -1,6 +1,6 @@
 ## Create a Hurtbox and Hitbox
 1. Create two new scenes by pressing the **+** icon at the top
-2. Save these scenes to the **Hitboxes and Hurtboxes** folder (or create it)
+2. Save these scenes to the **Overlap** folder (or create it)
 3. Add **Area2D** nodes to both scenes
 4. Add **CollisionShape2D** nodes to both **Area2D** nodes
 
@@ -96,3 +96,25 @@ export var damage = 1
 4. Any specialized hitboxes (such as the **SwordHitbox** for the player) can extend the **Hitbox.gd** file instead of **Area2D**. To easily do this, delete "Area2D" from the extends line at the top of the file and drag the **Hitbox.gd** file from the bottom left file browser to after the word "extends".
 5. Inside the scene of the desired object, select the **Hitbox** node in the left menu
 6. In the right menu, change the **Script Variables** > **Damage** to the desired value
+
+## Create a Player Detection Zone
+It may be useful to determine if the player has entered a certain area, such as to pick up an item or to determine if an enemy has spotted them.
+1. Create a new scene by pressing the **+** icon at the top
+2. Save the scene to the **Enemies** folder (or **Overlap** if it will be used outside of enemy spotting)
+3. Add an **Area2D** node to the scene
+4. Add a **CollisionShape2D** node as a child of the **Area2D** node
+5. To only check if the player has entered the zone, select the **Area2D** parent node and in the right menu, set **Collision** > **Layer** to nothing and **Collision** > **Mask** to **Player**
+6. Create a script for the **Area2D** parent node
+7. Select the **Area2D** parent node and in the right menu, open the **Node** tab and add the **body_entered(body: Node)** and **body_exited(body: Node)** signals
+8. In the script, add the following:
+```
+extends Area2D
+
+var player = null
+
+func _on_PlayerDetectionZone_body_entered(body):
+	player = body
+
+func _on_PlayerDetectionZone_body_exited(body):
+	player = null
+```
