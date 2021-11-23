@@ -121,11 +121,46 @@ func _physics_process(delta):
 	
 	match state:
 		IDLE:
-			velocity = velocity.move_toward(Vector2.ZERO, FRICTION * delta)
+			pass
 			
 		WANDER:
 			pass
 			
 		CHASE:
 			pass
+```
+
+## Make the Bat Detect and Chase the Player
+1. [Create a **PlayerDetectionZone**](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-player-detection-zone)
+2. In the **Bat** scene in the left menu, select **Instance a scene file as a Node** (looks like a chain)
+3. Select **PlayerDetectionZone**
+4. In the left menu, right click the **PlayerDetectionZone** and check **Editable Children**
+5. Select the **PlayerDetectionZone**'s child **CollisionShape2D**
+6. In the right menu, choose a shape and set its size
+7. In the **Bat** script, add the following (only relevant code is shown):
+```
+onready var playerDetectionZone = $PlayerDetectionZone
+
+func _physics_process(delta):
+	// knockback code
+	
+	match state:
+		IDLE:
+			velocity = velocity.move_toward(Vector2.ZERO, FRICTION * delta)
+			seek_player()
+			
+		WANDER:
+			// wander code
+			
+		CHASE:
+			var player = playerDetectionZone.player
+			if player != null:
+				var direction = (player.global_position - global_position).normalized()
+				velocity = velocity.move_toward(direction * MAX_SPEED, ACCELERATION * delta)
+			
+	velocity = move_and_slide(velocity)
+
+func seek_player():
+	if playerDetectionZone.can_see_player():
+		state = CHASE
 ```
