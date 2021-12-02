@@ -142,3 +142,9 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Make the Bat Face the Correct Direction](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#make-the-bat-face-the-correct-direction)
 * Interactions
   * [Create a Player Detection Zone](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-player-detection-zone)
+
+## [Episode 17: Player Stats + Enemy Attack](https://www.youtube.com/watch?v=1MO8DtnxSQs&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=17)
+* Enemies
+  * [Allow the Bat to Hurt the Player](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#allow-the-bat-to-hurt-the-player)
+* Player
+  * [How to Create Player Stats That can be Accessed Anywhere](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#how-to-create-player-stats-that-can-be-accessed-anywhere)
