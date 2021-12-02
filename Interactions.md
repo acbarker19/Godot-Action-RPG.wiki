@@ -121,3 +121,43 @@ func _on_PlayerDetectionZone_body_entered(body):
 func _on_PlayerDetectionZone_body_exited(body):
 	player = null
 ```
+
+## Stop Player from Continually Being Hurt By Enemies
+1. Open the **Hurtbox** scene
+2. Add a **Timer** node to the Hurtbox scene
+3. In the right menu, add the **timeout()** signal
+4. In the Hurtbox script, add the following:
+```
+extends Area2D
+
+const HitEffect = preload("res://Effects/HitEffect.tscn")
+
+var invincible = false setget set_invincible
+
+onready var timer = $Timer
+
+signal invincibility_start
+signal invincibility_ended
+
+func set_invincible(value):
+	invincible = value
+	if invincible:
+		emit_signal("invincibility_started")
+	else:
+		emit_signal("invincibility_ended")
+
+func start_invincibility(duration):
+	self.invincible = true
+	timer.start(duration)
+
+func create_hit_effect():
+	var effect = HitEffect.instance()
+	var main = get_tree().current_scene
+	main.add_child(effect)
+	effect.global_position = global_position
+
+func _on_Timer_timeout():
+	self.invincible = false
+```
+
+## Allow Enemy to Damage Again Player if They Stay in Player's Hurtbox
