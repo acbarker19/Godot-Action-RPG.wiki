@@ -169,6 +169,7 @@ func _on_Hurtbox_area_entered(area):
 	hurtbox.create_hit_effect()
 ```
 6. Add the following to the Bat script:
+```
 onready var hurtbox = $Hurtbox
 
 func _on_Hurtbox_area_entered(area):
