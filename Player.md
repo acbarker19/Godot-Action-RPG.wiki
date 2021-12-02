@@ -131,3 +131,28 @@ func roll_animation_finished():
 	state = MOVE
 ```
 4. [Call the roll_animation_finished() function on the last frame of the animations](https://github.com/acbarker19/Godot-Action-RPG/wiki/Sprites-and-Animations#call-a-function-during-an-animation)
+
+## How to Create Player Stats That can be Accessed Anywhere
+1. In the top navigation bar, select **Scene** > **New Inherited Scene...**
+2. Select **Stats.tscn** to create a scene with a Stats node
+3. In the right menu, set Max Health to the desired amount
+4. Save the scene as **PlayerStats.tscn**
+5. In the top navigation bar, select **Project** > **Project Settings**
+6. In the popup, click the **AutoLoad** tab
+7. Select the path to the PlayerStats file and click **Add**
+8. Open the **Player** script and add the following:
+```
+var stats = PlayerStats
+
+func _ready():
+	stats.connect("no_health", self, "queue_free")
+```
+9. [Add a Hurtbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hitbox-or-hurtbox-to-an-object) to the player
+10. In the right menu, select **Collision** > **Layer** > **PlayerHurtbox**
+11. In the right menu, select the **Node** tab
+12. In the right menu, double click **area_entered(area: Area2D)** to create a signal function in the Player script
+13. In the **Player** script, add the following:
+```
+func _on_Hurtbox_area_entered(area):
+	stats.health -= 1
+```
