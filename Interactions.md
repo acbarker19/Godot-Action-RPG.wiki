@@ -159,5 +159,34 @@ func create_hit_effect():
 func _on_Timer_timeout():
 	self.invincible = false
 ```
+5. Add the following to the Player script:
+```
+onready var hurtbox = $Hurtbox
+
+func _on_Hurtbox_area_entered(area):
+	stats.health -= area.damage
+	hurtbox.start_invincibility(0.5)
+	hurtbox.create_hit_effect()
+```
+6. Add the following to the Bat script:
+onready var hurtbox = $Hurtbox
+
+func _on_Hurtbox_area_entered(area):
+	stats.health -= area.damage
+	knockback = area.knockback_vector * 120
+	hurtbox.create_hit_effect()
+```
 
 ## Allow Enemy to Damage Again Player if They Stay in Player's Hurtbox
+1. [Create invincibility signals for the Hurtbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#stop-player-from-continually-being-hurt-by-enemies)
+2. Select the **Hurtbox** node
+3. In the right menu, select the **Node** tab
+4. In the right menu, add the **invincibility_start()** and **invincibility_ended()** signals
+5. In the Hurtbox script, add the following:
+```
+func _on_Hurtbox_invincibility_start():
+	monitorable = false
+
+func _on_Hurtbox_invincibility_ended():
+	monitorable = true
+```
