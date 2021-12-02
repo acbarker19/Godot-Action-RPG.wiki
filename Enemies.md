@@ -188,3 +188,8 @@ func _physics_process(delta):
 	
 			sprite.flip_h = velocity.x < 0
 ```
+
+## Allow the Bat to Hurt the Player
+1. Open the **Bat** scene
+2. [Add a Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hitbox-or-hurtbox-to-an-object) to the Bat
+3. In the right menu, select **Collision** > **Mask** > **PlayerHurtbox**
