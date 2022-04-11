@@ -203,3 +203,16 @@ func set_health(value):
 	health = value
 	emit_signal("health_changed", health)
 ```
+
+## Signal to Parent Node as Max Health Changes
+In **Stats**, add the following:
+```
+export var max_health = 1 setget set_max_health
+
+signal max_health_changed(value)
+
+func set_max_health(value):
+	max_health = value
+	self.health = min(health, max_health)
+	emit_signal("max_health_changed", max_health)
+```
