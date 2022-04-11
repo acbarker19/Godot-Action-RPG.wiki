@@ -216,6 +216,6 @@ signal max_health_changed(value)
 
 func set_max_health(value):
 	max_health = value
-	self.health = min(health, max_health)
+	self.health = min(health, max_health)   // if hearts is greater than max_hearts, hearts is lowered
 	emit_signal("max_health_changed", max_health)
 ```
