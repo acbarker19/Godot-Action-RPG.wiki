@@ -139,3 +139,6 @@ get_parent().add_child(objectName)
 objectName.global_position = global_position
 ```
 If the object can be created at a point in the world, it may be better to [get the world](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#how-to-add-something-programmatically-to-the-world-scene) instead of the parent node.
+
+## Control Nodes
+Control Nodes are primarily used for UI elements that are meant to stay on a specific position of the screen.
