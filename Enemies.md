@@ -193,3 +193,13 @@ func _physics_process(delta):
 1. Open the **Bat** scene
 2. [Add a Hitbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-a-hitbox-or-hurtbox-to-an-object) to the Bat
 3. In the right menu, select **Collision** > **Mask** > **PlayerHurtbox**
+
+## Signal to Parent Node as Health Changes
+In **Stats**, add the following:
+```
+signal health_changed(value)
+
+func set_health(value):
+	health = value
+	emit_signal("health_changed", health)
+```
