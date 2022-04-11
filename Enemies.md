@@ -87,6 +87,9 @@ func set_health(value):
 	health = value
 	if (health <= 0):
 		emit_signal("no_health")
+
+func _onready():
+	self.health = max_health
 ```
 3. Click on the **Stats** node withing the **Bat** scene
 4. In the right menu, open the **Node** tab and double click **Stats.gd** > **no_health()**
@@ -207,7 +210,7 @@ func set_health(value):
 ## Signal to Parent Node as Max Health Changes
 In **Stats**, add the following:
 ```
-export var max_health = 1 setget set_max_health
+export(int) var max_health = 1 setget set_max_health
 
 signal max_health_changed(value)
 
