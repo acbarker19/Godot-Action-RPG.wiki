@@ -151,3 +151,11 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Allow Enemy to Damage Again Player if They Stay in Player's Hurtbox](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#allow-enemy-to-damage-again-player-if-they-stay-in-players-hurtbox)
 * Player
   * [How to Create Player Stats That can be Accessed Anywhere](https://github.com/acbarker19/Godot-Action-RPG/wiki/Player#how-to-create-player-stats-that-can-be-accessed-anywhere)
+
+## [Episode 18: Player Hearts UI](https://www.youtube.com/watch?v=7A4EPIr-6Sc&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=18)
+* Enemies
+  * [Signal to Parent Node as Health Changes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#signal-to-parent-node-as-health-changes)
+* General Godot Information
+  * [Control Nodes](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#control-nodes)
+* User Interface
+  * [Add Health UI Element and Script](https://github.com/acbarker19/Godot-Action-RPG/wiki/User-Interface#add-health-ui-element-and-script)
