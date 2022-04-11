@@ -155,7 +155,9 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 18: Player Hearts UI](https://www.youtube.com/watch?v=7A4EPIr-6Sc&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=18)
 * Enemies
   * [Signal to Parent Node as Health Changes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#signal-to-parent-node-as-health-changes)
+  * [Signal to Parent Node as Max Health Changes](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#signal-to-parent-node-as-max-health-changes)
 * General Godot Information
   * [Control Nodes](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#control-nodes)
 * User Interface
   * [Add Health UI Element and Script](https://github.com/acbarker19/Godot-Action-RPG/wiki/User-Interface#add-health-ui-element-and-script)
+  * [Display the Health as Heart Icons](https://github.com/acbarker19/Godot-Action-RPG/wiki/User-Interface#display-the-health-as-heart-icons)
