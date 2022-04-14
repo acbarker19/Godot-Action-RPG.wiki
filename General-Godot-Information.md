@@ -142,3 +142,18 @@ If the object can be created at a point in the world, it may be better to [get t
 
 ## Control Nodes
 Control Nodes are primarily used for UI elements that are meant to stay on a specific position of the screen.
+
+## Monitor Game Performance
+To view general performance, do the following:
+1. Play the game
+2. In the IDE, select **Debugger** on the bottom menu
+3. In the Debugger menu that popped up, select the **Monitors** tab
+4. To view a graph of data, check one of the Monitors listed
+
+To see what is causing performance drops, do the following:
+1. select the **Profiler** tab in the bottom Debugger menu
+2. Select **Start**
+3. Play the game
+4. Select **Stop**
+5. Select a frame where performance dropped
+6. View the list of functions that took the most time or calls
