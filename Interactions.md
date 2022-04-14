@@ -191,3 +191,45 @@ func _on_Hurtbox_invincibility_start():
 func _on_Hurtbox_invincibility_ended():
 	monitorable = true
 ```
+
+## Create a Soft Collisions to Prevent Enemies from Overlapping
+1. Create a new Scene
+2. Set the root node as **Area2D**
+3. Rename the **Area2D** as **SoftCollision**
+4. Add a **CollisionShape2D** as a child node
+5. Save the scene as **SoftCollision** in the **Overlap** folder
+6. Create a script for the **SoftCollision** node
+7. Add the following to the script:
+```
+func is_colliding():
+	var areas = get_overlapping_areas()
+	return areas.size > 0
+	
+func get_push_vector():
+	var areas = get_overlapping_areas()
+	var push_vector = Vector2.ZERO
+	if is_colliding():
+		var area = areas[0]
+		push_vector = area.global_position.direction_to(global_position)
+		push_vector = push_vector.normalized()
+	return push_vector
+```
+8. [Add a **SoftCollision** layer](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layers-to-determine-what-objects-can-affect-other-objects-hurtboxes)
+9. In the right menu, set **Collision** > **Layer** to **SoftCollision** and set **Collision** > **Mask** to SoftCollision
+
+## Move an Enemy using Soft Collisions
+1. Open the **Bat** scene
+2. In the left menu, click **Instance a scene file as a Node** (looks like a chain)
+3. In the left menu, right click the SoftCollision and turn on **Editable Children**
+4. In the right menu, select the **Shape** and resize
+5. Open the Bat script and add the following:
+```
+onready var softCollision = $SoftCollision
+
+func _physics_process(delta):
+	// state machine code
+			
+	if softCollision.is_colliding():
+		velocity += softCollision.get_push_vector * delta * 400
+	velocity = move_and_slide(velocity)
+```
