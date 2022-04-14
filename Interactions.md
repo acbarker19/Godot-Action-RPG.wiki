@@ -217,7 +217,7 @@ func get_push_vector():
 8. [Add a **SoftCollision** layer](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-layers-to-determine-what-objects-can-affect-other-objects-hurtboxes)
 9. In the right menu, set **Collision** > **Layer** to **SoftCollision** and set **Collision** > **Mask** to SoftCollision
 
-## Move an Enemy using Soft Collisions
+## Add Soft Collisions to an Enemy to Prevent Overlap
 1. Open the **Bat** scene
 2. In the left menu, click **Instance a scene file as a Node** (looks like a chain)
 3. In the left menu, right click the SoftCollision and turn on **Editable Children**
