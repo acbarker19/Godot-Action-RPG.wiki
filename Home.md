@@ -162,6 +162,8 @@ The following is a breakdown of what is learned in each episode. This includes t
   * [Add Health UI Element and Script](https://github.com/acbarker19/Godot-Action-RPG/wiki/User-Interface#add-health-ui-element-and-script)
   * [Display the Health as Heart Icons](https://github.com/acbarker19/Godot-Action-RPG/wiki/User-Interface#display-the-health-as-heart-icons)
 ## [Episode 19: Enemy Soft Collisions + Profiling](https://www.youtube.com/watch?v=ffXx0dPejWY&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=19)
+* General Godot Information
+  * [Monitor Game Performance](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#monitor-game-performance)
 * Interactions
   * [Create a Soft Collision to Prevent Enemies from Overlapping](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#create-a-soft-collision-to-prevent-enemies-from-overlapping)
   * [Add Soft Collisions to an Enemy to Prevent Overlap](https://github.com/acbarker19/Godot-Action-RPG/wiki/Interactions#add-soft-collisions-to-an-enemy-to-prevent-overlap)
