@@ -192,7 +192,7 @@ func _on_Hurtbox_invincibility_ended():
 	monitorable = true
 ```
 
-## Create a Soft Collisions to Prevent Enemies from Overlapping
+## Create a Soft Collision to Prevent Enemies from Overlapping
 1. Create a new Scene
 2. Set the root node as **Area2D**
 3. Rename the **Area2D** as **SoftCollision**
