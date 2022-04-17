@@ -39,3 +39,9 @@ The options for aspect ratios can be [read about here](https://docs.godotengine.
 2. Click the **Input Map** tab
 3. Type a name in the top textbox and click **Add**
 4. [Add input keys](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-custom-keys-for-actions)
+
+## Add a Camera to Follow the Player
+1. In the **World** scene, attach a **Camera2D** node as a child of the **Player** node
+2. In the right menu, turn on **Current**
+3. To make fixed position UI (such as hearts) move with the camera, add a **CanvasLayer** node to the World scene
+4. Move the **HeartUI** node to be a child of the CanvasLayer node
