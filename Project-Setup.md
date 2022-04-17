@@ -41,7 +41,13 @@ The options for aspect ratios can be [read about here](https://docs.godotengine.
 4. [Add input keys](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-custom-keys-for-actions)
 
 ## Add a Camera to Follow the Player
-1. In the **World** scene, attach a **Camera2D** node as a child of the **Player** node
+1. In the **World** scene, add a **Camera2D** node
 2. In the right menu, turn on **Current**
-3. To make fixed position UI (such as hearts) move with the camera, add a **CanvasLayer** node to the World scene
-4. Move the **HeartUI** node to be a child of the CanvasLayer node
+3. Add a **RemoteTransform2D** node as the child of the **Player** node
+4. In the right menu, click **Remote Path**
+5. In the popup window, select **Camera2D**
+6. To make fixed position UI (such as hearts) move with the camera, add a **CanvasLayer** node to the World scene
+7. Move the **HeartUI** node to be a child of the CanvasLayer node
+8. To make the camera have less precise movements, select the Camera2D node and turn on **Smoothing** > **Enabled** in the right menu
+9. To make the camera snap to pixels, select **Project** > **Project Settings** in the top menu
+10. In the popup window, turn on **Rendering** > **Quality** **2d** > **Use Pixel Snap**
