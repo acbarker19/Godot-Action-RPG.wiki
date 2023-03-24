@@ -275,6 +275,7 @@ func _physics_process(delta):
 			
 			var direction = global_position.direction_to((wanderController.target_position))
 			velocity = velocity.move_toward(direction * MAX_SPEED, ACCELERATION * delta)
+                        sprite.flip_h = velocity.x < 0
 
 // code
 
