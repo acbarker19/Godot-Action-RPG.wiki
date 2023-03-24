@@ -255,6 +255,9 @@ func _on_Timer_timeout():
 ```
 onready var wanderController = $WanderController
 
+func _ready():
+	state = pick_random_state([IDLE, WANDER])
+
 func _physics_process(delta):
 	// code
 	
