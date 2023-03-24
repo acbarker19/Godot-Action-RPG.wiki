@@ -170,3 +170,4 @@ The following is a breakdown of what is learned in each episode. This includes t
 ## [Episode 20: Player Camera](https://www.youtube.com/watch?v=MA7jSbXfS34&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=20)
 * Project Setup
   * [Add a Camera to Follow the Player](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-a-camera-to-follow-the-player)
+## [Episode 20: Bat Wander State](https://www.youtube.com/watch?v=GAEeE_tVQEI&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=21)
