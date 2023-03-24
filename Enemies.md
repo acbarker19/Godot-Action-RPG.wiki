@@ -220,7 +220,7 @@ func set_max_health(value):
 	emit_signal("max_health_changed", max_health)
 ```
 
-## Make Enemy Wander
+## Make an Enemy Wander
 1. Open the **Bat** scene
 2. Add a new Node2D called **WanderController**
 3. Right click on **Wander Controller** and select **Save Branch as Scene**
@@ -281,4 +281,23 @@ func _physics_process(delta):
 func pick_random_state(state_list):
 	state_list.shuffle()
 	return state_list.pop_front()
+```
+
+## Prevent Wobbling Motion When Wandering
+Enemies will sometimes wander, reach a position, and then seem to wobble in place for a moment. To prevent this, add the following code to **Bat**:
+```
+export var WANDER_TARGET_RANGE = 4
+
+func _physics_process(delta):
+	// code
+	
+	match state:
+		//code
+			
+		WANDER:
+			// code
+			
+			if global_position.distance_to(wanderController.target_position) <= WANDER_TARGET_RANGE:
+				state = pick_random_state([IDLE, WANDER])
+				wanderController.start_wander_timer(rand_range(1, 3))
 ```
