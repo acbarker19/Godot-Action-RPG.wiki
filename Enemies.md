@@ -158,7 +158,7 @@ func _physics_process(delta):
 		CHASE:
 			var player = playerDetectionZone.player
 			if player != null:
-				var direction = (player.global_position - global_position).normalized()
+				var direction = global_position.direction_to((player.global_position))
 				velocity = velocity.move_toward(direction * MAX_SPEED, ACCELERATION * delta)
 			else:
 				state = IDLE
@@ -218,4 +218,67 @@ func set_max_health(value):
 	max_health = value
 	self.health = min(health, max_health)   // if hearts is greater than max_hearts, hearts is lowered
 	emit_signal("max_health_changed", max_health)
+```
+
+## Make Enemy Wander
+1. Open the **Bat** scene
+2. Add a new Node2D called **WanderController**
+3. Right click on **Wander Controller** and select **Save Branch as Scene**
+4. Save the scene within the Enemies folder
+5. Open the **WanderController** scene and add a new Timer node
+6. In the right menu, enable **Inspector** > **One Shot** and **Inspector** > **Autostart**
+7. Attach a new script to the **WanderController**
+8. In the right menu, add a **Node** > **Timer** > **timeout()**
+9. In **WanderController**, add the following code:
+```
+export(int) var wander_range = 32
+
+onready var start_position = global_position
+onready var target_position = global_position
+
+onready var timer = $Timer
+
+func update_target_position():
+	var target_vector = Vector2(rand_range(-wander_range, wander_range), rand_range(-wander_range, wander_range))
+	target_position = start_position + target_vector
+
+func get_time_left():
+	return timer.time_left
+
+func start_wander_timer(duration):
+	timer.start(duration)
+
+func _on_Timer_timeout():
+	update_target_position()
+```
+10. In **Bat**, add the following code:
+```
+onready var wanderController = $WanderController
+
+func _physics_process(delta):
+	// code
+	
+	match state:
+		IDLE:
+			//code
+
+			if wanderController.get_time_left() == 0:
+				state = pick_random_state([IDLE, WANDER])
+				wanderController.start_wander_timer(rand_range(1, 3))
+			
+		WANDER:
+			seek_player()
+			
+			if wanderController.get_time_left() == 0:
+				state = pick_random_state([IDLE, WANDER])
+				wanderController.start_wander_timer(rand_range(1, 3))
+			
+			var direction = global_position.direction_to((wanderController.target_position))
+			velocity = velocity.move_toward(direction * MAX_SPEED, ACCELERATION * delta)
+
+// code
+
+func pick_random_state(state_list):
+	state_list.shuffle()
+	return state_list.pop_front()
 ```
