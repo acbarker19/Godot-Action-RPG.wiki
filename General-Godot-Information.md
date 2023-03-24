@@ -157,3 +157,6 @@ To see what is causing performance drops, do the following:
 4. Select **Stop**
 5. Select a frame where performance dropped
 6. View the list of functions that took the most time or calls
+
+## Randomize Project Load States
+When a scene loads, it will load with the same seed for randomization. This means that every action the game takes independent of player interaction will be the same until some code changes. If the game should have a different state every time it loads, the game just needs to call the `randomize()` function somewhere. In this project, it is called in the **Player**'s **_ready()** function.
