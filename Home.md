@@ -171,3 +171,8 @@ The following is a breakdown of what is learned in each episode. This includes t
 * Project Setup
   * [Add a Camera to Follow the Player](https://github.com/acbarker19/Godot-Action-RPG/wiki/Project-Setup#add-a-camera-to-follow-the-player)
 ## [Episode 20: Bat Wander State](https://www.youtube.com/watch?v=GAEeE_tVQEI&list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a&index=21)
+* Enemies
+  * [Make an Enemy Wander](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#make-an-enemy-wander)
+  * [Prevent Wobbling Motion When Wandering](https://github.com/acbarker19/Godot-Action-RPG/wiki/Enemies#prevent-wobbling-motion-when-wandering)
+* General Godot Information
+  * [Randomize Project Load States](https://github.com/acbarker19/Godot-Action-RPG/wiki/General-Godot-Information#randomize-project-load-states)
